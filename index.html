@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Paco's Invitacional">
+<meta name="theme-color" content="#14392B">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Paco's Invitacional 2026</title>
+<style>
+/* ============================================================
+   PACO'S INVITACIONAL 2026 · archivo único autónomo
+   8 jugadores · 4 días · foursomes sin repetir
+   ============================================================ */
+:root{
+  --verde:#14392B; --verde-hondo:#0C231A; --verde-linea:#20503C;
+  --tarjeta:#F4EFE3; --tarjeta-linea:#DDD4C0;
+  --tinta:#1A1D19; --tinta-suave:#5C6459;
+  --laton:#C9A227; --bandera:#C0392B; --cal:#8FA396; --ok:#3E7D5A;
+  --r:10px;
+  --safe-t:env(safe-area-inset-top,0px);
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--verde-hondo);color:var(--tarjeta);font-family:var(--ui);font-size:16px;
+  line-height:1.4;-webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
+button,input,select{font-family:inherit;font-size:16px}
+button{cursor:pointer;border:none;background:none;color:inherit}
+
+header{position:sticky;top:0;z-index:30;background:var(--verde);
+  padding:calc(var(--safe-t) + 12px) 16px 0;border-bottom:1px solid var(--verde-linea)}
+.marca{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.marca h1{margin:0;font-size:17px;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
+.marca .fmt{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--laton);border:1px solid var(--laton);border-radius:4px;padding:2px 6px;white-space:nowrap}
+.dias{display:flex;gap:6px;margin:11px 0 0;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.dias::-webkit-scrollbar{display:none}
+.dia{flex:none;padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:600;background:transparent;
+  color:var(--cal);border:1px solid var(--verde-linea);white-space:nowrap;text-align:left;line-height:1.25}
+.dia b{display:block;font-size:12.5px}
+.dia i{display:block;font-style:normal;font-family:var(--mono);font-size:9px;letter-spacing:.06em;opacity:.75}
+.dia.on{background:var(--tarjeta);color:var(--verde-hondo);border-color:var(--tarjeta)}
+
+main{padding:14px 16px calc(84px + var(--safe-b));min-height:60vh}
+.vista{display:none}
+.vista.on{display:block;animation:sube .22s ease}
+@keyframes sube{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+h2.sec{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--cal);margin:20px 0 8px;font-weight:600}
+h2.sec:first-child{margin-top:2px}
+
+.cinta{background:var(--verde);border:1px solid var(--verde-linea);border-radius:var(--r);
+  padding:10px 13px;margin-bottom:11px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cinta .sede{font-size:14px;font-weight:700;letter-spacing:-.01em}
+.cinta .cuando{font-family:var(--mono);font-size:10.5px;color:var(--cal);letter-spacing:.05em;margin-top:2px}
+.cinta .salida{font-family:var(--mono);font-size:15px;font-weight:700;color:var(--laton);white-space:nowrap}
+
+.hoyo-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--tarjeta);
+  color:var(--tinta);border-radius:var(--r);padding:12px 10px;margin-bottom:10px}
+.flecha{width:46px;height:46px;border-radius:8px;background:var(--verde);color:var(--tarjeta);
+  font-size:20px;font-weight:700;display:grid;place-items:center;flex:none}
+.flecha:disabled{opacity:.25}
+.hoyo-info{text-align:center;flex:1;min-width:0}
+.hoyo-num{font-family:var(--mono);font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.hoyo-num small{font-size:13px;font-weight:600;color:var(--tinta-suave);letter-spacing:0}
+.hoyo-meta{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--tinta-suave);
+  margin-top:4px;text-transform:uppercase}
+
+.jug-fila{background:var(--tarjeta);color:var(--tinta);border-radius:var(--r);padding:11px 12px;
+  margin-bottom:8px;display:flex;align-items:center;gap:11px}
+.jug-id{flex:1;min-width:0}
+.jug-nom{font-weight:700;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jug-sub{font-family:var(--mono);font-size:10.5px;color:var(--tinta-suave);margin-top:2px;letter-spacing:.04em}
+.golpe{display:flex;align-items:center;gap:8px;flex:none}
+.bt{width:42px;height:42px;border-radius:8px;background:#E5DDC9;color:var(--tinta);font-size:21px;
+  font-weight:700;display:grid;place-items:center}
+.bt:active{background:#D6CBB2}
+.marcador{min-width:52px;height:46px;display:grid;place-items:center;font-family:var(--mono);font-size:25px;font-weight:700}
+.marcador.vacio{color:#B9AF97;font-size:19px}
+.pts{font-family:var(--mono);font-size:11px;font-weight:700;min-width:26px;text-align:right;color:var(--tinta-suave);flex:none}
+
+/* Notación de tarjeta */
+.nota{display:inline-grid;place-items:center;width:34px;height:34px;position:relative}
+.nota.birdie::before,.nota.eagle::before,.nota.eagle::after{content:"";position:absolute;inset:1px;
+  border:1.8px solid var(--bandera);border-radius:50%}
+.nota.eagle::after{inset:5px}
+.nota.bogey::before,.nota.doble::before,.nota.doble::after{content:"";position:absolute;inset:2px;
+  border:1.8px solid var(--verde);border-radius:2px}
+.nota.doble::after{inset:6px}
+
+.barra-prog{height:3px;background:var(--verde-linea);border-radius:99px;overflow:hidden;margin:12px 0 4px}
+.barra-prog i{display:block;height:100%;background:var(--laton);border-radius:99px;transition:width .3s ease}
+
+.scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--r)}
+table.card{border-collapse:collapse;background:var(--tarjeta);color:var(--tinta);width:100%;
+  font-family:var(--mono);font-size:12px}
+table.card th,table.card td{border:1px solid var(--tarjeta-linea);padding:5px 4px;text-align:center;min-width:29px}
+.ch{font-family:var(--mono);font-size:9.5px;color:var(--cal);margin-left:5px;font-weight:400}
+table.card th.nom,table.card td.nom{text-align:left;min-width:92px;position:sticky;left:0;background:var(--tarjeta);
+  z-index:2;font-family:var(--ui);font-weight:700;font-size:12.5px;border-right:2px solid var(--verde)}
+table.card thead th{background:var(--verde);color:var(--tarjeta);font-weight:700;font-size:11px;border-color:var(--verde-linea)}
+table.card thead th.nom{background:var(--verde);color:var(--tarjeta)}
+table.card tr.par td{background:#EAE3D2;font-size:11px;color:var(--tinta-suave)}
+table.card td.tot{background:#EAE3D2;font-weight:700}
+td.bajo{color:var(--bandera);font-weight:700}
+td.alto{color:var(--tinta-suave)}
+
+.pos-fila{display:flex;align-items:center;gap:11px;background:var(--tarjeta);color:var(--tinta);
+  border-radius:var(--r);padding:11px 13px;margin-bottom:7px}
+.pos-fila.lider{box-shadow:inset 3px 0 0 var(--laton)}
+.pos-n{font-family:var(--mono);font-size:15px;font-weight:700;width:22px;color:var(--tinta-suave);flex:none}
+.pos-fila.lider .pos-n{color:var(--laton)}
+.pos-id{flex:1;min-width:0}
+.pos-rondas{font-family:var(--mono);font-size:10.5px;color:var(--tinta-suave);margin-top:2px;letter-spacing:.05em}
+.pos-tot{font-family:var(--mono);font-size:21px;font-weight:700;flex:none}
+
+.grupo{background:var(--tarjeta);color:var(--tinta);border-radius:var(--r);padding:12px 14px;margin-bottom:8px}
+.grupo h3{margin:0 0 7px;font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--tinta-suave);font-weight:600;display:flex;justify-content:space-between}
+.grupo h3 span{color:var(--verde);font-weight:700}
+.grupo ol{margin:0;padding-left:19px}
+.grupo li{font-size:14.5px;padding:2px 0;font-weight:600}
+.grupo li span{font-family:var(--mono);font-size:11px;color:var(--tinta-suave);font-weight:400;margin-left:6px}
+.grupo li{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.grupo li.sel{background:var(--laton);color:var(--verde-hondo);border-radius:6px;
+  margin-left:-6px;padding-left:6px;padding-right:6px}
+.grupo li.sel span{color:var(--verde-hondo)}
+.sello.mal{color:var(--bandera);border-color:var(--bandera)}
+.sello{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--ok);
+  border:1px solid var(--ok);border-radius:99px;padding:4px 10px;margin-bottom:12px}
+.aviso{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;color:var(--laton);
+  border:1px solid var(--laton);border-radius:4px;padding:1px 6px;margin-left:6px;letter-spacing:.05em}
+
+.campo{margin-bottom:11px}
+.campo label{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cal);margin-bottom:4px}
+input[type=text],input[type=number],select{width:100%;padding:11px 12px;border-radius:8px;
+  border:1px solid var(--verde-linea);background:var(--verde);color:var(--tarjeta);font-size:16px}
+input:focus,select:focus{outline:2px solid var(--laton);outline-offset:1px}
+.fila-jug{display:grid;grid-template-columns:1fr 76px;gap:6px;margin-bottom:6px}
+.fila-jug input{padding:9px 10px;font-size:15px}
+.segm{display:flex;gap:5px;background:var(--verde);border-radius:9px;padding:4px;margin-bottom:11px}
+.segm button{flex:1;padding:9px 6px;border-radius:6px;font-size:13.5px;font-weight:600;color:var(--cal)}
+.segm button.on{background:var(--tarjeta);color:var(--verde-hondo)}
+.btn{display:block;width:100%;padding:13px;border-radius:9px;background:var(--laton);color:var(--verde-hondo);
+  font-weight:700;font-size:15px;margin-top:9px}
+.btn.sec{background:transparent;border:1px solid var(--verde-linea);color:var(--tarjeta)}
+.btn.peligro{background:transparent;border:1px solid var(--bandera);color:var(--bandera)}
+.nota-txt{font-size:12.5px;color:var(--cal);line-height:1.45;margin:8px 0 0}
+details.campo-editor{background:var(--verde);border-radius:9px;padding:11px;margin-bottom:8px}
+details.campo-editor summary{font-weight:700;font-size:14.5px;cursor:pointer;list-style:none}
+details.campo-editor summary::-webkit-details-marker{display:none}
+details.campo-editor summary::before{content:"▸ ";color:var(--laton)}
+details.campo-editor[open] summary::before{content:"▾ "}
+.hoyos-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;margin-top:9px}
+.hoyos-grid input{padding:6px 2px;text-align:center;font-family:var(--mono);font-size:13px}
+.hoyos-grid .h{font-family:var(--mono);font-size:9px;text-align:center;color:var(--cal)}
+
+/* ---------- Foto de la tarjeta ---------- */
+.foto-zona{background:var(--verde);border:1.5px dashed var(--verde-linea);border-radius:var(--r);
+  padding:26px 16px;text-align:center;margin-bottom:11px}
+.foto-zona p{margin:9px 0 0;font-size:12.5px;color:var(--cal);line-height:1.45}
+.foto-prev{width:100%;border-radius:var(--r);display:block;margin-bottom:10px;border:1px solid var(--verde-linea)}
+.foto-acc{display:flex;gap:8px;margin-bottom:11px}
+.foto-acc button{flex:1;padding:11px;border-radius:9px;font-size:13.5px;font-weight:700}
+.cargando{display:flex;align-items:center;gap:9px;justify-content:center;font-family:var(--mono);
+  font-size:12px;color:var(--laton);padding:14px}
+.spin{width:15px;height:15px;border:2px solid var(--verde-linea);border-top-color:var(--laton);
+  border-radius:50%;animation:gira .8s linear infinite;flex:none}
+@keyframes gira{to{transform:rotate(360deg)}}
+table.rev td.inp{padding:0;min-width:34px}
+table.rev td.inp input{width:100%;padding:7px 1px;text-align:center;font-family:var(--mono);font-size:13px;
+  font-weight:600;border:none;border-radius:0;background:transparent;color:var(--tinta)}
+table.rev td.inp input:focus{outline:2px solid var(--laton);outline-offset:-2px;background:#FFF9E8}
+table.rev td.inp input::placeholder{color:#C4BAA2}
+textarea.codigo{width:100%;padding:11px 12px;border-radius:8px;border:1px solid var(--verde-linea);
+  background:var(--verde);color:var(--tarjeta);font-family:var(--mono);font-size:13px;min-height:78px;
+  resize:vertical;-webkit-appearance:none}
+textarea.codigo:focus{outline:2px solid var(--laton);outline-offset:1px}
+.ok-msg{background:#EDF6F0;border:1px solid #BFDCCB;border-left:3px solid var(--ok);border-radius:8px;
+  padding:11px 13px;font-size:12.5px;color:#245C3E;margin-bottom:10px}
+.err{background:#FDF0EC;border:1px solid #E2C6BD;border-left:3px solid var(--bandera);border-radius:8px;
+  padding:11px 13px;font-size:12.5px;color:#8F2C1A;margin-bottom:10px}
+
+nav{position:fixed;bottom:0;left:0;right:0;z-index:40;background:var(--verde);
+  border-top:1px solid var(--verde-linea);display:flex;padding-bottom:var(--safe-b)}
+nav button{flex:1;padding:9px 2px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;
+  font-size:10px;font-weight:600;color:var(--cal)}
+nav button.on{color:var(--laton)}
+nav svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sl{margin:10px 0}
+.sl-gt{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--cal);margin:9px 0 3px}
+.sl-fila{display:flex;align-items:center;gap:7px;padding:3px 0}
+.sl-fila.mio .sl-par{font-weight:700;color:var(--tinta)}
+.sl-fila.sel .sl-par{font-weight:700;color:var(--tinta)}
+.sl-fila.oscura{border-bottom:1px solid var(--verde-linea);padding:7px 0}
+.sl-fila.oscura .sl-par{color:var(--tarjeta)}
+.sl-fila.oscura .sl-v{color:var(--cal)}
+.sl-fila.oscura .sl-v.arr{color:#6FD39B} .sl-fila.oscura .sl-v.aba{color:#E8836F}
+.ls-gt{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--cal);margin:14px 0 5px}
+.ls-fila{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.ls-fila.vail .ls-n{border-color:var(--laton)}
+.ls-fila input.ls-n{flex:1 1 auto;width:auto;min-width:0;padding:8px 10px;font-size:15px}
+.ls-fila .ls-n.txt{flex:1 1 auto;padding:8px 0;color:var(--cal);font-size:15px}
+.ls-nota{font-family:var(--mono);font-size:9.5px;color:var(--laton);border:1px solid var(--laton);
+  border-radius:4px;padding:2px 4px;white-space:nowrap}
+.ls-fila input.ls-v{flex:0 0 66px;width:66px;padding:8px 4px;text-align:center;font-family:var(--mono);font-size:16px;font-weight:700}
+.ls-fila input.ls-v.arr{color:var(--ok);border-color:var(--ok)}
+.ls-fila input.ls-v.aba{color:var(--bandera);border-color:var(--bandera)}
+.ls-x{width:30px;height:30px;color:var(--cal);font-size:14px;flex:none}
+.ls-add{width:auto;padding:6px 12px;font-size:13px;margin:0}
+.ls-dia{display:flex;align-items:center;gap:10px;justify-content:space-between;
+  border-bottom:1px solid var(--verde-linea);padding:8px 0;font-size:14px}
+.ls-dia span{font-family:var(--mono);font-size:11px;color:var(--cal)}
+.ls-dia .btn{width:auto;padding:7px 14px;margin:0;font-size:13px;flex:none}
+table.card.sl-tabla td.nom{min-width:96px}
+table.card.sl-tabla td.vacia{color:var(--tarjeta-linea)}
+table.card.sl-tabla td.sl-td{padding:2px}
+table.card.sl-tabla input{width:46px;padding:6px 2px;text-align:center;border:1px solid var(--tarjeta-linea);
+  border-radius:6px;background:#fff;color:var(--tinta);font-family:var(--mono);font-size:14px;font-weight:700}
+table.card.sl-tabla input.arr{color:var(--ok);border-color:var(--ok)}
+table.card.sl-tabla input.aba{color:var(--bandera);border-color:var(--bandera)}
+.sl-sug{min-width:34px;height:28px;border-radius:7px;border:1px dashed var(--verde-linea);
+  font-family:var(--mono);font-size:12px;font-weight:700;color:var(--cal);background:transparent}
+.sl-sug.hueco{border:0}
+.sl-par{flex:1;min-width:0;font-size:15px;font-weight:600;color:var(--tinta);white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.sl-v{min-width:46px;text-align:center;font-family:var(--mono);font-size:19px;font-weight:700;color:var(--tinta-suave)}
+.sl-v.arr{color:var(--ok)} .sl-v.aba{color:var(--bandera)}
+.sl .bt{width:30px;height:30px;font-size:17px;flex:none}
+.tee1{background:var(--verde);border:1px solid var(--verde-linea);border-radius:var(--r);
+  padding:11px 13px;margin-top:9px}
+.tee1-txt{font-size:14px;color:var(--tarjeta);line-height:1.35}
+.tee1-txt span{display:block;font-family:var(--mono);font-size:11px;color:var(--cal);margin-top:3px}
+.tee1-txt span.aviso{display:inline-flex;margin-top:5px}
+.tee1-bt{display:flex;gap:8px;margin-top:9px}
+.tee1-bt .btn{margin:0;padding:10px;font-size:14px}
+.ph{margin-top:10px}
+.ph-fila{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:14px;font-weight:600}
+.ph-fila+.ph-fila{border-top:1px solid var(--tarjeta-linea)}
+.ph-nom{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph-m{display:flex;gap:4px;font-family:var(--mono);font-size:12.5px;font-weight:700}
+.ph-m i{font-style:normal;min-width:20px;text-align:center;border-radius:4px;padding:1px 3px;
+  background:var(--tarjeta-linea);color:var(--tinta-suave)}
+.ph-m i.arr{background:var(--ok);color:#fff}
+.ph-m i.aba{background:var(--bandera);color:#fff}
+.ph-d{font-family:var(--mono);font-size:13px;font-weight:700;min-width:38px;text-align:right;color:var(--tinta-suave)}
+.ph-d.arr{color:var(--ok)} .ph-d.aba{color:var(--bandera)}
+.ph-fila.total{border-top:1.5px solid var(--tinta);margin-top:3px;padding-top:6px}
+.cuenta{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:3px 0;color:var(--tinta-suave)}
+.cuenta span:last-child{font-family:var(--mono);font-weight:700;color:var(--tinta)}
+.cuenta.total{border-top:1px solid var(--tarjeta-linea);margin-top:5px;padding-top:6px;font-weight:700;color:var(--tinta)}
+.cuenta.total span:last-child{font-size:16px}
+.cuenta span.arr{color:var(--ok)} .cuenta span.aba{color:var(--bandera)}
+table.card.pres td{font-family:var(--mono);font-size:10.5px;font-weight:700}
+table.card.pres td.nom{font-family:inherit;font-size:11.5px;font-weight:600;min-width:104px}
+table.card.pres td.vacia{background:var(--tarjeta-linea);opacity:.25}
+table.card.pres td.arr{color:var(--ok)}
+table.card.pres td.aba{color:var(--bandera)}
+table.card.pres td.nace{background:var(--laton);color:var(--verde-hondo)}
+.pcel .wrap{display:flex;align-items:flex-start;justify-content:center;gap:2px}
+.pcel .g{font-size:15px;font-weight:700;line-height:1.05}
+.pcel .ps{display:flex;flex-direction:column;font-family:var(--mono);font-size:8px;line-height:1.2;
+  color:var(--tinta-suave);padding-top:1px}
+.pcel .ps i{font-style:normal;white-space:nowrap}
+.pcel .ps i.nace{background:var(--laton);color:var(--verde-hondo);border-radius:2px;padding:0 1.5px;font-weight:700}
+.pcel .ps i.arr{color:var(--ok);font-weight:700}
+.pcel .ps i.aba{color:var(--bandera)}
+table.card td.pcel{vertical-align:top;padding:5px 3px;min-width:34px}
+.u-fila td{font-family:var(--mono);font-size:10px;color:var(--tinta-suave)}
+.vacio-msg{text-align:center;color:var(--cal);font-size:14px;padding:28px 16px;line-height:1.5}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="marca">
+    <h1 id="tituloTorneo">Paco's Invitacional 2026</h1>
+    <span class="fmt" id="chipSync" style="display:none"></span>
+    <span class="fmt" id="chipFormato">Stableford</span>
+  </div>
+  <div class="dias" id="tabsDias"></div>
+</header>
+
+<main>
+  <section class="vista on" id="v-hoy"></section>
+  <section class="vista" id="v-foto"></section>
+  <section class="vista" id="v-tarjeta"></section>
+  <section class="vista" id="v-pos"></section>
+  <section class="vista" id="v-presiones"></section>
+  <section class="vista" id="v-sliding"></section>
+  <section class="vista" id="v-grupos"></section>
+  <section class="vista" id="v-ajustes"></section>
+</main>
+
+<nav id="nav"></nav>
+
+<script>
+/* ============================================================
+   1. DATOS DEL TORNEO
+   ============================================================ */
+const DIAS = 4, HOYOS = 18, NJUG = 8;
+const VERSION = 5;   // sube al cambiar datos base: dispara migrar()
+
+/* --- Los 8 jugadores --- */
+const JUGADORES = [
+  'Paulino Fernández',
+  'Paco Sánchez',
+  'Alfredo Pérez',
+  'Javier Gordillo',
+  'Juan Carlos Zepeda',
+  'Ramón Quintana',
+  'Vic Reyes',
+  'Doc'
+];
+
+/* --- Primer grupo fijo del día 1 (grupo 1) ---
+   Juan Carlos (j4) · Alfredo (j2) · Vic (j6) · Paulino (j0)
+   Paulino va siempre al final de cualquier lista.                    */
+const PRIMER_GRUPO = ['j4','j3','j6','j0'];
+
+/* --- Los 4 campos ---
+   Fazio y Vail: par y SI tomados de la tarjeta real (verificado)
+   Norman y EagleVail: par total correcto, reparto por hoyo estimado
+   → confirmar en la casa club y corregir en Ajustes                      */
+const CAMPOS = [
+  { nombre:'Red Sky · Norman', sede:'Red Sky Ranch, Wolcott', fecha:'Lun 24 ago',
+    iso:'2026-08-24', salidas:['10:50','11:00'], tee:'Gold 6432', rating:70.3, slope:130, verificado:true,
+    par:[4,3,4,5,3,4,4,5,4, 3,4,5,4,4,4,3,4,5],
+    si :[5,15,3,13,11,17,9,1,7, 18,12,4,14,6,16,10,2,8] },
+
+  { nombre:'Red Sky · Fazio', sede:'Red Sky Ranch, Wolcott', fecha:'Mar 25 ago',
+    iso:'2026-08-25', salidas:['13:10','13:20'], tee:'Gold 6169', rating:69.0, slope:125, verificado:true,
+    par:[4,5,4,4,5,4,3,4,3, 3,4,4,4,4,5,4,3,5],
+    si :[11,9,15,7,1,13,5,3,17, 6,2,16,10,8,12,4,18,14] },
+
+  { nombre:'Vail Golf Club', sede:'1778 Vail Valley Dr, Vail', fecha:'Jue 27 ago',
+    iso:'2026-08-27', salidas:['09:40','09:50'], tee:'Blue', rating:70.8, slope:121, verificado:true,
+    par:[4,4,3,4,4,4,3,5,4, 4,4,5,4,4,3,4,3,5],
+    si :[7,5,13,11,9,1,15,17,3, 16,4,14,8,6,18,2,10,12] },
+
+  { nombre:'EagleVail Golf Club', sede:'459 Eagle Dr, Eagle-Vail', fecha:'Sáb 29 ago',
+    iso:'2026-08-29', salidas:['09:00','09:10'], tee:'Blue 6538', rating:70.5, slope:135, verificado:false,
+    par:[4,4,5,3,4,4,3,4,5, 4,3,4,5,4,4,3,4,4],
+    si :[5,9,1,17,7,3,15,11,13, 8,18,4,2,6,10,16,12,14] }
+];
+
+/* --- VER EL TORNEO EN VIVO (opcional) ---
+   Pega aquí la URL de tu Realtime Database de Firebase y reenvía el
+   archivo al grupo: todos verán el avance en línea sin configurar nada.
+   Gratis en console.firebase.google.com → Realtime Database.
+   Ejemplo: 'https://pacos-inv-default-rtdb.firebaseio.com'            */
+const SYNC_URL_EMBEBIDA = '';                    // p.ej. 'https://poli.tudominio.com'
+const SYNC_TOKEN_EMBEBIDO = '';                  // el mismo TORNEO_TOKEN del servidor
+const SYNC_SALA = 'pacos-invitacional-2026';
+
+function estadoInicial(){
+  return {
+    version:VERSION,
+    torneo:{ nombre:"Paco's Invitacional 2026", formato:'stableford', usarHcp:true, esquema:'convivencia' },
+    ia:{ key:'', modelo:'claude-sonnet-5' },
+    sync:{ url:SYNC_URL_EMBEBIDA, token:SYNC_TOKEN_EMBEBIDO, sala:SYNC_SALA,
+           activo:!!SYNC_URL_EMBEBIDA },
+    pend:[], ct:{},
+    jugadores: JUGADORES.map((n,i)=>({ id:'j'+i, nombre:n, indice:15 })),
+    campos: CAMPOS.map(c=>({...c, par:[...c.par], si:[...c.si]})),
+    grupos:null, scores:{},
+    diaActivo:0, grupoActivo:0, hoyoActivo:0, vista:'hoy'
+  };
+}
+let S = estadoInicial();
+
+const LLAVE='copa-vail-2026';
+let memoria=null;
+function guardar(){ const t=JSON.stringify(S); try{ localStorage.setItem(LLAVE,t); }catch(e){ memoria=t; } }
+function cargar(){
+  try{ const t=localStorage.getItem(LLAVE)||memoria; if(t) S=Object.assign(estadoInicial(),JSON.parse(t)); }
+  catch(e){}
+  if(S.version!==VERSION){ migrar(); S.version=VERSION; }
+  if(!S.sliding) S.sliding={};
+  if(!S.lista) S.lista=LISTA_SLIDING.map(x=>({n:x.n,v:x.v,nota:x.nota||''}));
+  if(!S.sync) S.sync={url:'',token:'',sala:SYNC_SALA,activo:false};
+  if(S.sync.token===undefined) S.sync.token='';
+  if(SYNC_TOKEN_EMBEBIDO && !S.sync.token) S.sync.token=SYNC_TOKEN_EMBEBIDO;
+  if(!S.pend) S.pend=[]; if(!S.ct) S.ct={};
+  if(SYNC_URL_EMBEBIDA && !S.sync.url){ S.sync.url=SYNC_URL_EMBEBIDA; S.sync.activo=true; }
+  if(!S.grupos) S.grupos=gruposFijando(S.torneo.esquema);
+  sembrar();
+  // Al abrir, salta al día que corresponde a la fecha de hoy
+  const d=new Date();                       // fecha LOCAL, no UTC
+  const hoy=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')
+              +'-'+String(d.getDate()).padStart(2,'0');
+  const i=S.campos.findIndex(c=>c.iso===hoy);
+  if(i>=0) S.diaActivo=i;
+}
+
+/* Actualiza una app ya instalada sin perder los golpes capturados */
+function migrar(){
+  S.torneo.nombre = "Paco's Invitacional 2026";
+  const p=S.jugadores.find(j=>j.id==='j1');
+  if(p && /francisco/i.test(p.nombre)) p.nombre='Paco Sánchez';
+  S.grupos = gruposFijando(S.torneo.esquema);
+  // Los campos son datos de referencia: se refrescan siempre, los golpes no se tocan
+  S.campos = CAMPOS.map(x=>({...x, par:[...x.par], si:[...x.si]}));
+  guardar();
+}
+
+/* ============================================================
+   2. FOURSOMES SIN REPETIR
+   Dos formas distintas de partir 8 jugadores en 4+4 nunca
+   comparten un grupo: si compartieran uno, el complemento sería
+   forzoso y serían la misma partición. Por eso basta con elegir
+   4 particiones distintas de las 35 posibles para garantizar que
+   ningún foursome se repita. La búsqueda usa esa libertad para
+   optimizar cómo se reparten las parejas.
+   ============================================================ */
+function combinaciones(arr,k){
+  const res=[];
+  (function rec(ini,act){
+    if(act.length===k){ res.push([...act]); return; }
+    for(let i=ini;i<arr.length;i++){ act.push(arr[i]); rec(i+1,act); act.pop(); }
+  })(0,[]);
+  return res;
+}
+/* Los dos calendarios óptimos, ya resueltos.
+   Buscarlos en vivo cuesta ~2 s en una laptop y medio minuto en un iPhone,
+   y el resultado siempre es el mismo, así que van precalculados.
+   Ambos cumplen lo esencial: ningún foursome se repite en los 4 días.
+     convivencia → todos juegan con todos; 4 parejas coinciden 3 veces
+     equilibrio  → nadie coincide más de 2 veces; 4 parejas no se cruzan  */
+const CALENDARIOS = {
+  convivencia: [[[0,1,2,3],[4,5,6,7]], [[0,1,4,5],[2,3,6,7]],
+                [[0,1,6,7],[2,3,4,5]], [[0,2,4,6],[1,3,5,7]]],
+  equilibrio:  [[[0,1,2,3],[4,5,6,7]], [[0,1,4,5],[2,3,6,7]],
+                [[0,2,4,6],[1,3,5,7]], [[0,3,5,6],[1,2,4,7]]]
+};
+function generarGrupos(esquema='convivencia'){
+  const cal = CALENDARIOS[esquema] || CALENDARIOS.convivencia;
+  return cal.map(dia=>dia.map(g=>g.map(i=>'j'+i)));
+}
+
+/* Remapea el calendario para que el día 1 grupo A sean los cuatro
+   que ya quedaron acordados, sin tocar la garantía de no repetir.  */
+function gruposFijando(esquema,barajar){
+  const base=generarGrupos(esquema);
+  let a=[...PRIMER_GRUPO];
+  let b=S.jugadores.map(j=>j.id).filter(id=>!a.includes(id));
+  if(barajar){ a=revolver(a); b=revolver(b); }
+  const mapa={};
+  base[0][0].forEach((id,i)=>mapa[id]=a[i]);
+  base[0][1].forEach((id,i)=>mapa[id]=b[i]);
+  return base.map(dia=>dia.map(g=>{
+    const m=g.map(id=>mapa[id]);
+    return [...m.filter(id=>id!=='j0'), ...m.filter(id=>id==='j0')];   // Paulino al final
+  }));
+}
+function revolver(arr){
+  const c=[...arr];
+  for(let i=c.length-1;i>0;i--){ const k=Math.floor(Math.random()*(i+1)); [c[i],c[k]]=[c[k],c[i]]; }
+  return c;
+}
+
+/* ============================================================
+   3. HANDICAP Y PUNTUACIÓN
+   ============================================================ */
+const jug = id => S.jugadores.find(j=>j.id===id);
+const parTotal = c => c.par.reduce((a,b)=>a+b,0);
+function hcpCampo(j,c){
+  if(!S.torneo.usarHcp) return 0;
+  return Math.round(parseFloat(j.indice)||0);   // un solo indice para los cuatro campos
+}
+function golpesEnHoyo(ch,si){
+  if(ch===0) return 0;
+  if(ch<0){                                  // jugador "plus": devuelve golpes
+    const p=-ch;
+    return -(Math.floor(p/18)+(si>18-(p%18)?1:0));
+  }
+  return Math.floor(ch/18)+(si<=(ch%18)?1:0);
+}
+function scoreDe(d,jid,h){ const r=S.scores['d'+d]; if(!r||!r[jid]) return null;
+  const v=r[jid][h]; return (v===null||v===undefined)?null:v; }
+function fijarScore(d,jid,h,v,tRemoto){
+  const k='d'+d;
+  if(!S.scores[k]) S.scores[k]={};
+  if(!S.scores[k][jid]) S.scores[k][jid]=Array(HOYOS).fill(null);
+  S.scores[k][jid][h]=v;
+  const llave=d+'.'+jid+'.'+h;
+  if(tRemoto){ S.ct[llave]=tRemoto; }
+  else{
+    S.ct[llave]=Date.now();
+    if(sincronizando()){
+      S.pend.push({d,jid,h,v,t:S.ct[llave]});
+      if(S.pend.length>2000) S.pend=S.pend.slice(-1500);
+      programarSync();
+    }
+  }
+  guardar();
+}
+const puntosStableford=(neto,par)=>Math.max(0,2-(neto-par));
+
+function resumenRonda(d,jid){
+  const c=S.campos[d], ch=hcpCampo(jug(jid),c);
+  let bruto=0,neto=0,pts=0,jugados=0;
+  for(let h=0;h<HOYOS;h++){
+    const g=scoreDe(d,jid,h); if(g===null) continue;
+    jugados++; const n=g-golpesEnHoyo(ch,c.si[h]);
+    bruto+=g; neto+=n; pts+=puntosStableford(n,c.par[h]);
+  }
+  return {bruto,neto,pts,jugados,ch};
+}
+function resumenTotal(jid){
+  let bruto=0,neto=0,pts=0,jugados=0; const rondas=[];
+  for(let d=0;d<DIAS;d++){ const r=resumenRonda(d,jid); rondas.push(r);
+    bruto+=r.bruto; neto+=r.neto; pts+=r.pts; jugados+=r.jugados; }
+  return {bruto,neto,pts,jugados,rondas};
+}
+const esStableford=()=>S.torneo.formato==='stableford';
+const valorOrden=r=>esStableford()?-r.pts:(S.torneo.usarHcp?r.neto:r.bruto);
+
+/* ============================================================
+   4. VISTAS
+   ============================================================ */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* nombre corto para la tarjeta: respeta nombres compuestos (Juan Carlos Zepeda -> Juan Carlos) */
+const corto=n=>{const p=String(n??'').trim().split(/\s+/);return p.length>=3?p[0]+' '+p[1]:p[0];};
+function claseNota(g,par){
+  if(g===null) return '';
+  const d=g-par;
+  return d<=-2?'eagle':d===-1?'birdie':d===1?'bogey':d>=2?'doble':'';
+}
+function cinta(d){
+  const c=S.campos[d];
+  return `<div class="cinta">
+    <div><div class="sede">${esc(c.nombre)}</div>
+    <div class="cuando">${esc(c.fecha)} · ${esc(c.sede)}</div></div>
+    <div class="salida">${esc(c.salidas[S.grupoActivo]||c.salidas[0])}</div></div>`;
+}
+
+/* ---------- Captura ---------- */
+function vistaHoy(){
+  const d=S.diaActivo, c=S.campos[d], h=S.hoyoActivo;
+  const grupo=S.grupos[d][S.grupoActivo];
+  let hechos=0;
+  S.grupos[d].forEach(g=>g.forEach(jid=>{ for(let i=0;i<HOYOS;i++) if(scoreDe(d,jid,i)!==null) hechos++; }));
+
+  let html=cinta(d)+`
+    <div class="segm">
+      <button class="${S.grupoActivo===0?'on':''}" onclick="setGrupo(0)">Grupo 1 · ${esc(c.salidas[0])}</button>
+      <button class="${S.grupoActivo===1?'on':''}" onclick="setGrupo(1)">Grupo 2 · ${esc(c.salidas[1])}</button>
+    </div>
+    <div class="hoyo-nav">
+      <button class="flecha" onclick="mueveHoyo(-1)" ${h===0?'disabled':''}>‹</button>
+      <div class="hoyo-info">
+        <div class="hoyo-num">${h+1}<small> / 18</small></div>
+        <div class="hoyo-meta">Par ${c.par[h]} · SI ${c.si[h]}</div>
+      </div>
+      <button class="flecha" onclick="mueveHoyo(1)" ${h===HOYOS-1?'disabled':''}>›</button>
+    </div>`;
+
+  grupo.forEach(jid=>{
+    const j=jug(jid), ch=hcpCampo(j,c), gp=golpesEnHoyo(ch,c.si[h]);
+    const g=scoreDe(d,jid,h);
+    const neto=g===null?null:g-gp;
+    const pts=neto===null?null:puntosStableford(neto,c.par[h]);
+    html+=`<div class="jug-fila">
+      <div class="jug-id">
+        <div class="jug-nom">${esc(j.nombre)}${gp>0?' <span style="color:var(--bandera);font-family:var(--mono);font-size:11px">'+'•'.repeat(Math.min(gp,3))+'</span>':''}</div>
+        <div class="jug-sub">HCP ${ch}${g!==null?' · neto '+neto:''}</div>
+      </div>
+      <div class="golpe">
+        <button class="bt" onclick="cambiaGolpe('${jid}',-1)">−</button>
+        <div class="marcador ${g===null?'vacio':''}" onclick="ponPar('${jid}')">
+          ${g===null?'–':`<span class="nota ${claseNota(g,c.par[h])}">${g}</span>`}
+        </div>
+        <button class="bt" onclick="cambiaGolpe('${jid}',1)">+</button>
+      </div>
+      <div class="pts">${pts===null?'':(esStableford()?pts+'p':(neto-c.par[h]>0?'+':'')+(neto-c.par[h]))}</div>
+    </div>`;
+  });
+
+  /* ---- presiones en vivo, sólo si estás en este grupo ---- */
+  if(grupo.includes('j0')){
+    const nueveFin = h<9?8:17, etNueve = h<9?'la ida':'la vuelta';
+    const sg=v=>v>0?'+'+v:(v<0?''+v:'0');
+    let filasPH='';
+    grupo.filter(id=>id!=='j0').forEach(rid=>{
+      const m=presionesMatch(d,'j0',rid,h);
+      const vivas=m.apuestas.filter(a=>a.fin===nueveFin && a.ini<=h);
+      const marc=vivas.length
+        ? vivas.map(a=>`<i class="${a.st>0?'arr':(a.st<0?'aba':'')}">${sg(a.st)}</i>`).join('')
+        : '<i>—</i>';
+      filasPH+=`<div class="ph-fila"><span class="ph-nom">${esc(corto(jug(rid).nombre))}</span>
+        <span class="ph-m">${marc}</span></div>`;
+    });
+    /* en el tee del 1: pactar los golpes del día */
+    let tee1='';
+    if(h===0){
+      const rivs=grupo.filter(id=>id!=='j0');
+      const yaHay=rivs.some(rid=>slidingDe(d,'j0',rid)!==0);
+      const prev=rivs.map(rid=>{ const v=slidingLista('j0',rid);
+        return esc(corto(jug(rid).nombre))+' '+(v===null?'?':(v<0?'te da '+(-v):(v>0?'le das '+v:'parejos'))); }).join(' · ');
+      const falta=rivs.some(rid=>slidingLista('j0',rid)===null);
+      tee1=`<div class="tee1">
+        <div class="tee1-txt">${yaHay?'Golpes pactados para hoy.':'Salen parejos. ¿Aplicas el sliding?'}
+          <span>${esc(prev)}</span>${falta?'<span class="aviso">falta alguien en la lista</span>':''}</div>
+        <div class="tee1-bt">
+          <button class="btn ${yaHay?'sec':''}" onclick="aplicaListaAlDia(${d})">Aplicar sliding</button>
+          <button class="btn sec" onclick="dejarParejos(${d})">Parejos</button>
+        </div></div>`;
+    }
+    html+=`<div class="grupo ph"><h3>Presiones <span>en ${etNueve}, tras el ${h+1}</span></h3>
+      ${filasPH}</div>${tee1}`;
+  }
+  html+=`<div class="barra-prog"><i style="width:${(hechos/(8*HOYOS)*100).toFixed(1)}%"></i></div>
+    <p class="nota-txt">${hechos} de 144 golpes capturados. Toca el guion para anotar el par y ajusta con − o +.</p>`;
+  $('v-hoy').innerHTML=html;
+}
+function setGrupo(i){ S.grupoActivo=i; borrador=null; guardar(); render(); }
+function mueveHoyo(n){ S.hoyoActivo=Math.max(0,Math.min(HOYOS-1,S.hoyoActivo+n)); guardar(); render(); }
+function ponPar(jid){ const d=S.diaActivo,h=S.hoyoActivo;
+  if(scoreDe(d,jid,h)===null){ fijarScore(d,jid,h,S.campos[d].par[h]); render(); } }
+function cambiaGolpe(jid,n){
+  const d=S.diaActivo,h=S.hoyoActivo,a=scoreDe(d,jid,h);
+  if(a===null) fijarScore(d,jid,h,S.campos[d].par[h]);
+  else fijarScore(d,jid,h,(a+n)<1?null:Math.min(15,a+n));
+  render();
+}
+
+/* ---------- Tarjeta ---------- */
+function vistaTarjeta(){
+  const d=S.diaActivo,c=S.campos[d];
+  const ids=[...S.grupos[d][0],...S.grupos[d][1]];
+  const out=c.par.slice(0,9).reduce((a,b)=>a+b,0), inn=c.par.slice(9).reduce((a,b)=>a+b,0);
+  let th='<th class="nom">Jugador</th>';
+  for(let h=0;h<9;h++) th+=`<th>${h+1}</th>`; th+='<th>OUT</th>';
+  for(let h=9;h<18;h++) th+=`<th>${h+1}</th>`; th+='<th>IN</th><th>TOT</th>';
+  let fp='<td class="nom">Par</td>';
+  for(let h=0;h<9;h++) fp+=`<td>${c.par[h]}</td>`; fp+=`<td>${out}</td>`;
+  for(let h=9;h<18;h++) fp+=`<td>${c.par[h]}</td>`; fp+=`<td>${inn}</td><td>${out+inn}</td>`;
+  let filas='', filasPts='';
+  ids.forEach(jid=>{
+    const j=jug(jid); let f=`<td class="nom">${esc(corto(j.nombre))}</td>`; let so=0,si_=0;
+    const ch=hcpCampo(j,c);
+    let fq=`<td class="nom">${esc(corto(j.nombre))}<span class="ch">${ch}</span></td>`, po=0, pi=0;
+    for(let h=0;h<9;h++){ const g=scoreDe(d,jid,h); if(g!==null) so+=g;
+      f+=`<td class="${g===null?'':(g<c.par[h]?'bajo':(g>c.par[h]?'alto':''))}">${g??'·'}</td>`;
+      const q=g===null?null:puntosStableford(g-golpesEnHoyo(ch,c.si[h]),c.par[h]); if(q!==null) po+=q;
+      fq+=`<td class="${q===null?'':(q>=3?'bajo':(q===0?'alto':''))}">${q??'·'}</td>`; }
+    f+=`<td class="tot">${so||'·'}</td>`; fq+=`<td class="tot">${po||'·'}</td>`;
+    for(let h=9;h<18;h++){ const g=scoreDe(d,jid,h); if(g!==null) si_+=g;
+      f+=`<td class="${g===null?'':(g<c.par[h]?'bajo':(g>c.par[h]?'alto':''))}">${g??'·'}</td>`;
+      const q=g===null?null:puntosStableford(g-golpesEnHoyo(ch,c.si[h]),c.par[h]); if(q!==null) pi+=q;
+      fq+=`<td class="${q===null?'':(q>=3?'bajo':(q===0?'alto':''))}">${q??'·'}</td>`; }
+    f+=`<td class="tot">${si_||'·'}</td><td class="tot">${(so+si_)||'·'}</td>`;
+    fq+=`<td class="tot">${pi||'·'}</td><td class="tot">${(po+pi)||'·'}</td>`;
+    filas+=`<tr>${f}</tr>`; filasPts+=`<tr>${fq}</tr>`;
+  });
+  /* fila de indices de dificultad, para ver donde cae cada golpe */
+  let fsi='<td class="nom">Dificultad</td>';
+  for(let h=0;h<9;h++) fsi+=`<td>${c.si[h]}</td>`; fsi+='<td>—</td>';
+  for(let h=9;h<18;h++) fsi+=`<td>${c.si[h]}</td>`; fsi+='<td>—</td><td>—</td>';
+  const tablaPts = !esStableford() ? '' : `
+    <h2 class="sec">Puntos stableford</h2>
+    <div class="scroll-x"><table class="card">
+      <thead><tr>${th}</tr></thead>
+      <tbody><tr class="par">${fsi}</tr>${filasPts}</tbody>
+    </table></div>
+    <p class="nota-txt">Par neto = 2, birdie = 3, eagle = 4, bogey = 1, peor = 0.
+    El número junto a cada nombre son sus golpes de ventaja; la fila de arriba es el índice
+    de dificultad de cada hoyo, que decide en cuáles los recibe.</p>`;
+  $('v-tarjeta').innerHTML=cinta(d)+`
+    <div class="scroll-x"><table class="card">
+      <thead><tr>${th}</tr></thead>
+      <tbody><tr class="par">${fp}</tr>${filas}</tbody>
+    </table></div>` + tablaPts + `
+    <button class="btn" onclick="compartirDia()">Mandar este día por WhatsApp</button>
+    <p class="nota-txt">Desliza la tabla para ver la segunda vuelta; los números en rojo son bajo par.
+    Manda tu día al grupo para que todos tengan el torneo completo.</p>`;
+}
+
+/* ---------- Posiciones ---------- */
+let modoPos='total';
+function vistaPos(){
+  const lista=S.jugadores.map(j=>{
+    const t=resumenTotal(j.id), r=resumenRonda(S.diaActivo,j.id);
+    return {j,t,r,orden: modoPos==='total'?valorOrden(t):valorOrden(r)};
+  }).filter(x=>modoPos==='total'?x.t.jugados>0:x.r.jugados>0).sort((a,b)=>a.orden-b.orden);
+
+  let html=`<div class="segm">
+    <button class="${modoPos==='total'?'on':''}" onclick="setPos('total')">Acumulado</button>
+    <button class="${modoPos==='dia'?'on':''}" onclick="setPos('dia')">${esc(S.campos[S.diaActivo].fecha)}</button>
+  </div>`;
+  if(!lista.length){
+    html+=`<p class="vacio-msg">Todavía no hay golpes capturados.<br>Empieza en la pestaña Hoy.</p>`;
+  }else{
+    lista.forEach((x,i)=>{
+      const r=modoPos==='total'?x.t:x.r;
+      const val=esStableford()?r.pts:(S.torneo.usarHcp?r.neto:r.bruto);
+      const det=modoPos==='total'
+        ? x.t.rondas.map(rr=>rr.jugados?(esStableford()?rr.pts:(S.torneo.usarHcp?rr.neto:rr.bruto)):'–').join('  ·  ')
+        : `${r.jugados} hoyos · hcp ${r.ch}`;
+      html+=`<div class="pos-fila ${i===0?'lider':''}">
+        <div class="pos-n">${i+1}</div>
+        <div class="pos-id"><div class="jug-nom">${esc(x.j.nombre)}</div><div class="pos-rondas">${det}</div></div>
+        <div class="pos-tot">${val}${esStableford()?'<span style="font-size:12px"> p</span>':''}</div>
+      </div>`;
+    });
+    html+=`<p class="nota-txt">${esStableford()
+      ?'Stableford: gana quien acumula más puntos. Par neto = 2, birdie = 3, eagle = 4, bogey = 1.'
+      :(S.torneo.usarHcp?'Stroke play neto: gana el score más bajo después de handicap.':'Stroke play bruto: gana el score más bajo sin handicap.')}</p>`;
+  }
+  $('v-pos').innerHTML=html;
+}
+function setPos(m){ modoPos=m; render(); }
+
+/* ---------- Grupos ---------- */
+let selGrupo=null;   // {d,gi,i} del jugador tocado, para intercambiar
+function tocaJugador(d,gi,i){
+  if(selGrupo && selGrupo.d===d && selGrupo.gi===gi && selGrupo.i===i){ selGrupo=null; render(); return; }
+  if(!selGrupo || selGrupo.d!==d){ selGrupo={d,gi,i}; render(); return; }
+  const a=S.grupos[d][selGrupo.gi], b=S.grupos[d][gi];
+  const t=a[selGrupo.i]; a[selGrupo.i]=b[i]; b[i]=t;
+  selGrupo=null; guardar(); render();
+}
+/* ============================================================
+   PRESIONES · match play por nueves, presion automatica al 2.
+   Cada apuesta lleva su marcador y genera la suya al llegar a
+   2 abajo; ninguna se cierra: corren hasta el 9 y hasta el 18.
+   ============================================================ */
+const VALOR_IDA    = 5;    // cada presion de la ida
+const VALOR_VUELTA = 10;   // cada presion de la vuelta: vale el doble
+const BONO_MAYORIA = 10;   // para quien acumule mas presiones entre las dos vueltas
+/* Lista maestra de sliding del grupo.  − da golpes  ·  + los recibe. */
+const LISTA_SLIDING = [
+  {n:'Paulino Fernandez Mora',v:-12},{n:'Juan Pablo Fer',v:2,nota:'Blancas'},
+  {n:'Dario Mora',v:-18},{n:'Francisco',v:-1},{n:'Enrique Ponzanelli',v:1},
+  {n:'Eduardo Dommit',v:3},{n:'Francisco Cuevas',v:-3},{n:'Chango',v:1},
+  {n:'Javier Gordillo',v:3},{n:'Ponza',v:-2},{n:'Carlos Alvarez Figueroa',v:-10},
+  {n:'Víctor Reyes',v:-9},{n:'Ramón',v:-3},{n:'René Ortiz',v:5},
+  {n:'Mau Medina',v:-11},{n:'Emilio Uriarte',v:-11},{n:'Paco Morales',v:-2},
+  {n:'Mau Otero',v:11},{n:'Jorge Salomé',v:6},{n:'Salomón Díaz',v:1},
+  {n:'Pepe Garrido',v:1},{n:'David Flores',v:6},{n:'Javier Hory',v:-1},
+  {n:'Paco Sánchez',v:12},{n:'Jorge Martínez (bro)',v:7}
+];
+let presRival=null;
+/* Handicap deslizante: golpes pactados entre dos jugadores para un dia.
+   Positivo = el primero (por id) le da golpes al segundo. */
+const sinAcentos=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+/* Liga un jugador con su renglón de la lista. Exige que todos los nombres de uno
+   estén dentro del otro (admitiendo diminutivos: Vic → Víctor). Si hay duda, no liga. */
+function casaTok(a,b){ return a===b || (a.length>=3 && b.startsWith(a)) || (b.length>=3 && a.startsWith(b)); }
+function idxLista(nombre){
+  const p=sinAcentos(nombre).split(/\s+/).filter(Boolean); if(!p.length) return -1;
+  const cont=(chicos,grandes)=>chicos.every(t=>grandes.some(u=>casaTok(t,u)));
+  const c=[];
+  S.lista.forEach((e,i)=>{
+    const q=sinAcentos(e.n).replace(/\(.*?\)/g,'').split(/\s+/).filter(Boolean);
+    if(!q.length) return;
+    if(cont(p,q)||cont(q,p)) c.push(i);
+  });
+  return c.length===1?c[0]:-1;
+}
+function valorLista(jid){ const i=idxLista(jug(jid).nombre); return i<0?null:(parseInt(S.lista[i].v,10)||0); }
+/* Golpes que 'a' le da a 'b' según la lista: la diferencia entre sus valores. */
+function slidingLista(a,b){ const va=valorLista(a), vb=valorLista(b);
+  return (va===null||vb===null)?null:(vb-va); }
+function setLista(i,campo,val){
+  if(campo==='v') S.lista[i].v=Math.max(-36,Math.min(36,parseInt(val,10)||0));
+  else S.lista[i][campo]=val;
+  guardar(); render();
+}
+function agregaLista(){ S.lista.push({n:'',v:0,nota:''}); guardar(); render(); }
+function borraLista(i){ S.lista.splice(i,1); guardar(); render(); }
+function dejarParejos(d){
+  const g=(S.grupos[d]||[]).find(x=>x.includes('j0')); if(!g) return;
+  g.filter(id=>id!=='j0').forEach(rid=>setSliding(d,'j0',rid,0));
+}
+function aplicaListaAlDia(d){
+  const g=(S.grupos[d]||[]).find(x=>x.includes('j0')); if(!g) return;
+  g.filter(id=>id!=='j0').forEach(rid=>{ const v=slidingLista('j0',rid); if(v!==null) setSliding(d,'j0',rid,v); });
+}
+const claveSl=(d,a,b)=>d+'|'+[a,b].slice().sort().join('|');
+function slidingDe(d,a,b){            // golpes que 'a' le da a 'b' (negativo = los recibe)
+  const v=(S.sliding||{})[claveSl(d,a,b)]||0;
+  return [a,b].slice().sort()[0]===a ? v : -v;
+}
+function setSliding(d,a,b,v){
+  if(!S.sliding) S.sliding={};
+  /* El tope tiene que dar cabida a la diferencia real de la lista: entre los ocho
+     del Vail llega a 24 (Paulino -12 contra Paco +12) y en la lista completa a 30.
+     Con 18 se guardaba menos de lo que anunciaba la pantalla del tee. */
+  v=Math.max(-36,Math.min(36,v|0));
+  const k=claveSl(d,a,b);
+  if(v===0) delete S.sliding[k];
+  else S.sliding[k] = ([a,b].slice().sort()[0]===a) ? v : -v;
+  guardar(); render();
+}
+/* Sugerencia: quien perdio el dia anterior contra ese rival recibe un golpe mas. */
+function slidingSugerido(d,a,b){
+  if(d===0) return 0;
+  const prev=slidingDe(d-1,a,b);
+  const m=presionesMatch(d-1,a,b);
+  if(!m.apuestas.some(x=>x.hist.some(v=>v!==null))) return prev;
+  const din=m.porNueve[0]*VALOR_IDA+m.porNueve[1]*VALOR_VUELTA;
+  if(din<0) return prev-1;            // 'a' perdio: recibe un golpe mas
+  if(din>0) return prev+1;
+  return prev;
+}
+function presionesMatch(d,jidA,jidB,hasta){
+  if(hasta===undefined) hasta=17;
+  const c=S.campos[d];
+  const sv=slidingDe(d,jidA,jidB);    // + = A le da golpes a B
+  const neto=(jid,h)=>{ const g=scoreDe(d,jid,h); if(g===null) return null;
+    const recibe = (jid===jidA) ? (sv<0?-sv:0) : (sv>0?sv:0);
+    return g - (recibe?golpesEnHoyo(recibe,c.si[h]):0); };
+  const apuestas=[]; const porNueve=[];
+  [[0,8,'Ida'],[9,17,'Vuelta']].forEach(([ini,fin,nom])=>{
+    let aps=[{et:nom+' · salida',ini,fin,st:0,p:false,hist:new Array(18).fill(null)}];
+    apuestas.push(aps[0]);
+    let nPres=0;
+    for(let h=ini;h<=Math.min(fin,hasta);h++){
+      const na=neto(jidA,h), nb=neto(jidB,h);
+      if(na===null||nb===null) continue;
+      const r = na<nb?1:(na>nb?-1:0);
+      aps.forEach(ap=>{ if(h>=ap.ini){ ap.st+=r; ap.hist[h]=ap.st; } });
+      const nuevas=[];
+      aps.forEach(ap=>{ if(!ap.p && Math.abs(ap.st)>=2 && h>=ap.ini && h<fin){
+        ap.p=true; nPres++;
+        nuevas.push({et:nom+' · presión '+nPres,ini:h+1,fin,st:0,p:false,hist:new Array(18).fill(null)}); } });
+      aps=aps.concat(nuevas); nuevas.forEach(x=>apuestas.push(x));
+    }
+    porNueve.push(aps.reduce((t,ap)=>t+(ap.st>0?1:(ap.st<0?-1:0)),0));
+  });
+  apuestas.forEach(ap=>ap.unidad = ap.st>0?1:(ap.st<0?-1:0));
+  return {apuestas,porNueve,unidades:porNueve[0]+porNueve[1]};
+}
+function dineroMatch(d,a,b){
+  const m=presionesMatch(d,a,b);
+  if(!m.apuestas.some(x=>x.hist.some(v=>v!==null))) return null;   // dia sin capturar
+  let ga=0,gb=0; m.apuestas.forEach(x=>{ if(x.unidad>0)ga++; else if(x.unidad<0)gb++; });
+  const bono = ga>gb?BONO_MAYORIA:(gb>ga?-BONO_MAYORIA:0);
+  return m.porNueve[0]*VALOR_IDA + m.porNueve[1]*VALOR_VUELTA + bono;
+}
+/* Cuenta acumulada de presiones en los cuatro dias, contra cada rival que te toco */
+function cuentaPresiones(){
+  const porRival={}, porDia=[]; let gran=0;
+  for(let dd=0; dd<DIAS; dd++){
+    const g=(S.grupos[dd]||[]).find(x=>x.includes('j0'));
+    let dDia=null;
+    if(g) g.filter(id=>id!=='j0').forEach(rid=>{
+      const din=dineroMatch(dd,'j0',rid);
+      if(din===null) return;
+      porRival[rid]=(porRival[rid]||0)+din; gran+=din; dDia=(dDia||0)+din;
+    });
+    porDia.push(dDia);
+  }
+  return {porRival,porDia,gran};
+}
+function setRival(j){ presRival=j; render(); }
+function vistaPresiones(){
+  const d=S.diaActivo, c=S.campos[d];
+  const miGrupo=S.grupos[d].find(g=>g.includes('j0'))||S.grupos[d][0];
+  const rivales=miGrupo.filter(id=>id!=='j0');
+  if(!rivales.length){ $('v-presiones').innerHTML=cinta(d)+'<p class="vacio-msg">No hay rivales en tu grupo.</p>'; return; }
+  if(!rivales.includes(presRival)) presRival=rivales[0];
+  const m=presionesMatch(d,'j0',presRival);
+  const sg=v=>v>0?'+'+v:(v<0?''+v:'0');
+
+  let th='<th class="nom">Hoyo</th>';
+  for(let h=0;h<9;h++) th+=`<th>${h+1}</th>`; th+='<th>OUT</th>';
+  for(let h=9;h<18;h++) th+=`<th>${h+1}</th>`; th+='<th>IN</th><th>TOT</th>';
+  let fp='<td class="nom">Par</td>';
+  for(let h=0;h<9;h++) fp+=`<td>${c.par[h]}</td>`; fp+=`<td>${c.par.slice(0,9).reduce((a,b)=>a+b,0)}</td>`;
+  for(let h=9;h<18;h++) fp+=`<td>${c.par[h]}</td>`; fp+=`<td>${c.par.slice(9).reduce((a,b)=>a+b,0)}</td><td>${parTotal(c)}</td>`;
+
+  /* ---- tabla 1: los golpes ---- */
+  const suma=(jid,a,b)=>{ let t=0,n=0; for(let h=a;h<b;h++){ const g=scoreDe(d,jid,h); if(g!==null){t+=g;n++;} } return n?t:'·'; };
+  const filaG=(jid,et)=>{
+    let f=`<td class="nom">${esc(et)}</td>`;
+    for(let h=0;h<9;h++){ const g=scoreDe(d,jid,h);
+      f+=`<td class="${g===null?'':(g<c.par[h]?'bajo':(g>c.par[h]?'alto':''))}">${g??'·'}</td>`; }
+    f+=`<td class="tot">${suma(jid,0,9)}</td>`;
+    for(let h=9;h<18;h++){ const g=scoreDe(d,jid,h);
+      f+=`<td class="${g===null?'':(g<c.par[h]?'bajo':(g>c.par[h]?'alto':''))}">${g??'·'}</td>`; }
+    f+=`<td class="tot">${suma(jid,9,18)}</td><td class="tot">${suma(jid,0,18)}</td>`;
+    return `<tr>${f}</tr>`;
+  };
+
+  /* ---- tabla 2: una presión por renglón; la vuelta reusa el mismo renglón ---- */
+  const ida = m.apuestas.filter(a=>a.fin===8), vta = m.apuestas.filter(a=>a.fin===17);
+  const nRen = Math.max(ida.length, vta.length);
+  const cel=(ap,h)=>{
+    if(!ap || ap.hist[h]===null) return '<td class="vacia"></td>';
+    const v=ap.hist[h], nace=(h===ap.ini && h!==0 && h!==9);
+    return `<td class="${nace?'nace':(v>0?'arr':(v<0?'aba':''))}">${sg(v)}</td>`;
+  };
+  let filasP='', ganA=0, ganB=0;
+  for(let k=0;k<nRen;k++){
+    const a=ida[k], b=vta[k];
+    if(a){ a.unidad>0?ganA++:(a.unidad<0?ganB++:0); }
+    if(b){ b.unidad>0?ganA++:(b.unidad<0?ganB++:0); }
+    const u=(a?a.unidad*VALOR_IDA:0)+(b?b.unidad*VALOR_VUELTA:0);
+    let f=`<td class="nom">Presión ${k+1}</td>`;
+    for(let h=0;h<9;h++) f+=cel(a,h);
+    f+=`<td class="tot ${a?(a.unidad>0?'arr':(a.unidad<0?'aba':'')):''}">${a?sg(a.st):''}</td>`;
+    for(let h=9;h<18;h++) f+=cel(b,h);
+    f+=`<td class="tot ${b?(b.unidad>0?'arr':(b.unidad<0?'aba':'')):''}">${b?sg(b.st):''}</td>`;
+    f+=`<td class="tot ${u>0?'arr':(u<0?'aba':'')}">${u===0?'—':sg(u)}</td>`;
+    filasP+=`<tr>${f}</tr>`;
+  }
+  const dIda=m.porNueve[0]*VALOR_IDA, dVta=m.porNueve[1]*VALOR_VUELTA;
+  let fu=`<td class="nom">Dinero</td>`;
+  for(let h=0;h<9;h++) fu+='<td></td>';
+  fu+=`<td class="tot ${dIda>0?'arr':(dIda<0?'aba':'')}">${sg(dIda)}</td>`;
+  for(let h=9;h<18;h++) fu+='<td></td>';
+  fu+=`<td class="tot ${dVta>0?'arr':(dVta<0?'aba':'')}">${sg(dVta)}</td>`;
+  fu+=`<td class="tot ${dIda+dVta>0?'arr':(dIda+dVta<0?'aba':'')}">${sg(dIda+dVta)}</td>`;
+  /* la ida vale VALOR_IDA por presion, la vuelta el doble; el bono va para quien junte mas presiones */
+  const bono = ganA>ganB ? BONO_MAYORIA : (ganB>ganA ? -BONO_MAYORIA : 0);
+  const dinero = dIda + dVta + bono;
+  const nomR=corto(jug(presRival).nombre);
+  const segm=rivales.map(id=>`<button class="${presRival===id?'on':''}" onclick="setRival('${id}')">${esc(corto(jug(id).nombre))}</button>`).join('');
+  const veredicto = dinero===0 ? 'Tablas con '+esc(nomR)
+    : (dinero>0 ? 'Te debe '+dinero+' '+esc(nomR) : 'Le debes '+Math.abs(dinero)+' a '+esc(nomR));
+  $('v-presiones').innerHTML=cinta(d)+`
+    <div class="segm">${segm}</div>
+    <div class="scroll-x"><table class="card">
+      <thead><tr>${th}</tr></thead>
+      <tbody><tr class="par">${fp}</tr>${filaG('j0','Tú')}${filaG(presRival,nomR)}</tbody>
+    </table></div>
+    <h2 class="sec">Presiones · ${esc(veredicto)}</h2>
+    <div class="scroll-x"><table class="card pres">
+      <thead><tr>${th}</tr></thead>
+      <tbody>${filasP}<tr class="u-fila">${fu}</tr></tbody>
+    </table></div>
+    <div class="grupo" style="margin-top:10px"><h3>Cuenta</h3>
+      <div class="cuenta"><span>Ida · ${ida.length} presi${ida.length===1?'ón':'ones'} × ${VALOR_IDA}
+        <b style="color:var(--tinta)">(${m.porNueve[0]>0?'ganas '+m.porNueve[0]:(m.porNueve[0]<0?'pierdes '+(-m.porNueve[0]):'tablas')})</b></span>
+        <span>${sg(dIda)}</span></div>
+      <div class="cuenta"><span>Vuelta · ${vta.length} presi${vta.length===1?'ón':'ones'} × ${VALOR_VUELTA}
+        <b style="color:var(--tinta)">(${m.porNueve[1]>0?'ganas '+m.porNueve[1]:(m.porNueve[1]<0?'pierdes '+(-m.porNueve[1]):'tablas')})</b></span>
+        <span>${sg(dVta)}</span></div>
+      <div class="cuenta"><span>El match · ${ganA} presi${ganA===1?'ón tuya':'ones tuyas'} contra ${ganB}${bono===0?' · empatados, no se paga':''}</span>
+        <span>${bono===0?'—':sg(bono)}</span></div>
+      <div class="cuenta total"><span>${dinero<0?'Pagas':(dinero>0?'Cobras':'Tablas')}</span>
+        <span>${dinero===0?'—':Math.abs(dinero)}</span></div>
+    </div>
+    ${(()=>{ const q=cuentaPresiones();
+      const dias=q.porDia.map((v,i)=>v===null?'':`<div class="cuenta"><span>${esc(S.campos[i].fecha)} · ${esc(S.campos[i].nombre)}</span><span class="${v>0?'arr':(v<0?'aba':'')}">${v===0?'—':sg(v)}</span></div>`).join('');
+      const riv=Object.entries(q.porRival).sort((a,b)=>a[1]-b[1])
+        .map(([rid,v])=>`<div class="cuenta"><span>${esc(corto(jug(rid).nombre))}</span><span class="${v>0?'arr':(v<0?'aba':'')}">${sg(v)}</span></div>`).join('');
+      if(!riv) return '';
+      return `<div class="grupo" style="margin-top:10px"><h3>Cuenta del torneo <span>presiones</span></h3>
+        ${dias}
+        <div class="cuenta total"><span>${q.gran<0?'Vas pagando':(q.gran>0?'Vas cobrando':'Vas a mano')}</span>
+          <span>${q.gran===0?'—':Math.abs(q.gran)}</span></div>
+        <div class="sl-gt" style="margin-top:10px">Contra cada quien</div>${riv}</div>`; })()}
+    <p class="nota-txt">Cada renglón es una presión, con su marcador hoyo por hoyo desde que nace.
+    En <b>verde</b> vas arriba, en <b>rojo</b> abajo, y el hoyo donde nace una presión va en dorado.
+    Al llegar una apuesta a 2 abajo se abre otra sola; ninguna se cierra, todas corren hasta el 9 o el 18.
+    La vuelta reusa el mismo renglón que la ida. Cada presión de la ida vale ${VALOR_IDA} y cada una de la
+    vuelta ${VALOR_VUELTA}; hay ${BONO_MAYORIA} extra para quien junte más presiones entre las dos vueltas,
+    y la presión que termina empatada se lava.<br><br>
+    Esto es el juego de tu foursome, aparte del <b>Paco's Invitacional</b>, que se lleva en stableford neto
+    entre los ocho y va en la pestaña Tabla.</p>`;
+}
+function setSlidingMio(d,rid,v){ setSliding(d,'j0',rid, -(parseInt(v,10)||0)); }
+function agregaJugadorALista(jid){ S.lista.unshift({n:jug(jid).nombre,v:0,nota:''}); guardar(); render(); }
+function vistaSliding(){
+  const enTorneo=new Map();          // indice en la lista -> id del jugador del Vail
+  S.jugadores.forEach(j=>{ const i=idxLista(j.nombre); if(i>=0 && !enTorneo.has(i)) enTorneo.set(i,j.id); });
+
+  const renglon=(e,i,marca)=>`<div class="ls-fila${marca?' vail':''}">
+      <input class="ls-n" type="text" value="${esc(e.n)}" onchange="setLista(${i},'n',this.value)">
+      ${e.nota?`<span class="ls-nota">${esc(e.nota)}</span>`:''}
+      <input class="ls-v ${e.v>0?'arr':(e.v<0?'aba':'')}" type="number" step="1" value="${e.v}"
+        onchange="setLista(${i},'v',this.value)">
+      <button class="ls-x" onclick="borraLista(${i})">✕</button>
+    </div>`;
+
+  /* --- arriba: los que sí juegan el Vail --- */
+  let arriba='', faltan='';
+  S.jugadores.forEach(j=>{
+    const i=idxLista(j.nombre);
+    if(i>=0) arriba+=renglon(S.lista[i],i,true);
+    else faltan+=`<div class="ls-fila falta">
+      <span class="ls-n txt">${esc(j.nombre)}</span>
+      <button class="btn sec ls-add" onclick="agregaJugadorALista('${j.id}')">Agregar</button></div>`;
+  });
+  /* --- abajo: el resto de la lista --- */
+  let resto='';
+  S.lista.forEach((e,i)=>{ if(!enTorneo.has(i)) resto+=renglon(e,i,false); });
+
+  /* --- botones para llevar la lista a cada día --- */
+  let aplicar='';
+  for(let d=0;d<DIAS;d++){
+    const g=(S.grupos[d]||[]).find(x=>x.includes('j0')); if(!g) continue;
+    const riv=g.filter(id=>id!=='j0');
+    const txt=riv.map(rid=>{ const v=slidingLista('j0',rid);
+      return corto(jug(rid).nombre)+' '+(v===null?'?':(v>0?'+'+v:v)); }).join(' · ');
+    aplicar+=`<div class="ls-dia"><div><b>${esc(S.campos[d].fecha)}</b><br><span>${esc(txt)}</span></div>
+      <button class="btn sec" onclick="aplicaListaAlDia(${d})">Aplicar</button></div>`;
+  }
+
+  $('v-sliding').innerHTML=`
+    <h2 class="sec" style="margin-top:14px">Golf Sliding</h2>
+    <p class="nota-txt" style="margin:0 0 10px">Negativo da golpes, positivo los recibe. Entre dos jugadores
+    se dan los golpes de la diferencia — por ejemplo −12 contra +3 son 15 golpes.</p>
+    <div class="ls-gt">En el Vail</div>${arriba}${faltan}
+    <div class="ls-gt">Resto de la lista</div>${resto}
+    <button class="btn sec" style="margin-top:10px" onclick="agregaLista()">Agregar jugador</button>
+    <h2 class="sec">Llevar la lista a cada día</h2>
+    <p class="nota-txt" style="margin:0 0 8px">Al aplicarla, los golpes de la diferencia entran en las presiones
+    de ese día. Si jugaron parejos, no la apliques.</p>
+    ${aplicar}`;
+}
+function vistaGrupos(){
+  const fs=S.grupos.flatMap(dia=>dia.map(g=>g.slice().sort().join(',')));
+  const repes=fs.length-new Set(fs).size;
+  let html = repes===0
+    ? `<div class="sello">✓ Ningún foursome se repite en los 4 días</div>`
+    : `<div class="sello mal">⚠ ${repes} foursome${repes>1?'s':''} repetido${repes>1?'s':''}</div>`;
+  const conteo={};
+  S.grupos.forEach(dia=>dia.forEach(g=>combinaciones(g,2).forEach(([a,b])=>{
+    const k=[a,b].sort().join('|'); conteo[k]=(conteo[k]||0)+1; })));
+  S.grupos.forEach((dia,d)=>{
+    const c=S.campos[d];
+    html+=`<h2 class="sec">${esc(c.fecha)} · ${esc(c.nombre)}</h2>`;
+    dia.forEach((g,gi)=>{
+      html+=`<div class="grupo"><h3>Grupo ${gi+1} <span>${esc(c.salidas[gi])}</span></h3><ol>`;
+      g.forEach((jid,i)=>{ const j=jug(jid);
+        const marcado = selGrupo && selGrupo.d===d && selGrupo.gi===gi && selGrupo.i===i;
+        html+=`<li class="${marcado?'sel':''}" onclick="tocaJugador(${d},${gi},${i})">${esc(j.nombre)}<span>índice ${esc(j.indice)}</span></li>`; });
+      html+=`</ol></div>`;
+    });
+  });
+  const vals=Object.values(conteo), sinCoincidir=28-vals.length;
+  html+=`<div class="segm" style="margin-top:14px">
+      <button class="${S.torneo.esquema==='convivencia'?'on':''}" onclick="setEsquema('convivencia')">Convivencia</button>
+      <button class="${S.torneo.esquema==='equilibrio'?'on':''}" onclick="setEsquema('equilibrio')">Equilibrio</button>
+    </div>
+    <p class="nota-txt"><b>Convivencia:</b> todos juegan con todos al menos una vez; algunas parejas coinciden 3 veces.<br>
+    <b>Equilibrio:</b> nadie coincide más de 2 veces; 4 parejas no llegan a jugar juntas.<br>
+    Ahora: ${sinCoincidir} parejas sin coincidir, máximo ${vals.length?Math.max(...vals):0} coincidencias.</p>
+    <p class="nota-txt">${selGrupo
+      ? '<b>'+esc(jug(S.grupos[selGrupo.d][selGrupo.gi][selGrupo.i]).nombre)+' seleccionado.</b> Toca a otro del mismo día para intercambiarlos, o tócalo de nuevo para soltarlo.'
+      : 'Para cambiar los grupos a mano: toca un jugador y luego a otro del mismo día; se intercambian de lugar.'}</p>
+    <button class="btn sec" onclick="rehacerGrupos()">Volver a sortear los grupos</button>`;
+  $('v-grupos').innerHTML=html;
+}
+function setEsquema(e){ selGrupo=null; S.torneo.esquema=e; S.grupos=gruposFijando(e); guardar(); render(); }
+function rehacerGrupos(){
+  // Vuelve a sortear los días 2 al 4; el grupo A del día 1 queda intacto
+  selGrupo=null;
+  S.grupos=gruposFijando(S.torneo.esquema,true);
+  guardar(); render();
+}
+
+/* ---------- Ajustes ---------- */
+function vistaAjustes(){
+  let html=`<h2 class="sec">Torneo</h2>
+    <div class="campo"><label>Nombre</label>
+      <input type="text" value="${esc(S.torneo.nombre)}" onchange="S.torneo.nombre=this.value;guardar();render()"></div>
+    <div class="segm">
+      <button class="${esStableford()?'on':''}" onclick="setFormato('stableford')">Stableford</button>
+      <button class="${!esStableford()?'on':''}" onclick="setFormato('stroke')">Stroke play</button>
+    </div>
+    <div class="segm">
+      <button class="${S.torneo.usarHcp?'on':''}" onclick="setHcp(true)">Con handicap</button>
+      <button class="${!S.torneo.usarHcp?'on':''}" onclick="setHcp(false)">Bruto</button>
+    </div>
+    <h2 class="sec">Jugadores</h2>
+    <div class="fila-jug" style="font-family:var(--mono);font-size:10px;color:var(--cal);text-transform:uppercase;letter-spacing:.1em">
+      <div>Nombre</div><div>Índice</div></div>`;
+  const listaJug=S.jugadores.map((j,i)=>({j,i})).sort((x,y)=>(x.j.id==='j0')-(y.j.id==='j0'));
+  listaJug.forEach(({j,i})=>{
+    html+=`<div class="fila-jug">
+      <input type="text" value="${esc(j.nombre)}" onchange="setJug(${i},'nombre',this.value)">
+      <input type="number" step="0.1" value="${esc(j.indice)}" onchange="setJug(${i},'indice',this.value)">
+    </div>`;
+  });
+  html+=`<h2 class="sec">Campos</h2>`;
+  S.campos.forEach((c,d)=>{
+    html+=`<details class="campo-editor">
+      <summary>${esc(c.fecha)} · ${esc(c.nombre)}
+        <span style="font-family:var(--mono);font-size:11px;color:var(--cal)">par ${parTotal(c)}</span>
+        ${c.verificado?'':'<span class="aviso">por verificar</span>'}</summary>
+      <div class="campo" style="margin-top:11px"><label>Nombre</label>
+        <input type="text" value="${esc(c.nombre)}" onchange="setCampo(${d},'nombre',this.value)"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="campo"><label>Rating</label>
+          <input type="number" step="0.1" value="${c.rating}" onchange="setCampo(${d},'rating',this.value)"></div>
+        <div class="campo"><label>Slope</label>
+          <input type="number" value="${c.slope}" onchange="setCampo(${d},'slope',this.value)"></div>
+      </div>
+      <label style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cal)">Par por hoyo</label>
+      ${gridHoyos(d,'par')}
+      <label style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cal);display:block;margin-top:11px">Índice de dificultad (SI)</label>
+      ${gridHoyos(d,'si')}
+    </details>`;
+  });
+  html+=`<p class="nota-txt">Fazio, Norman y Vail traen la tarjeta completa y real. De EagleVail el par total
+    es correcto pero el reparto por hoyo es estimado. Los rating y slope corresponden a salidas intermedias:
+    ajústalos a la salida que jueguen.</p>`;
+  html+=`<h2 class="sec">Ver el torneo en vivo</h2>
+    <div class="segm">
+      <button class="${S.sync.activo?'on':''}" onclick="setSync('activo',true)">Activada</button>
+      <button class="${!S.sync.activo?'on':''}" onclick="setSync('activo',false)">Apagada</button>
+    </div>
+    <div class="campo"><label>URL de POLI</label>
+      <input type="text" value="${esc(S.sync.url)}" placeholder="https://poli.tudominio.com"
+        onchange="setSync('url',this.value)" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="campo"><label>Token del torneo</label>
+      <input type="text" value="${esc(S.sync.token)}" placeholder="el mismo del servidor"
+        onchange="setSync('token',this.value)" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="campo"><label>Sala</label>
+      <input type="text" value="${esc(S.sync.sala)}" onchange="setSync('sala',this.value)"
+        autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <button class="btn sec" onclick="cicloSync()">Sincronizar ahora</button>
+    <p class="nota-txt">Estado: ${esc(syncEstado)}${syncUltimo?' · última vez '+new Date(syncUltimo).toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'}):''}${S.pend.length?' · '+S.pend.length+' golpes en cola':''}.<br>
+      Todos ven las posiciones en vivo: cada golpe sube solo y baja a los demás teléfonos cada 15 segundos.
+      Sin señal la app sigue funcionando y sube todo al recuperarla. Apunta al módulo Torneo de POLI;
+      llena SYNC_URL_EMBEBIDA y SYNC_TOKEN_EMBEBIDO en el archivo antes de reenviarlo y a los demás les
+      llega ya configurada.</p>
+  `;
+  html+=`<h2 class="sec">Invitar al grupo</h2>
+    <button class="btn" onclick="compartirApp()">Mandar la app por WhatsApp</button>
+    <p class="nota-txt">Manda el archivo junto con las instrucciones de instalación.
+      Si tu iPhone no deja adjuntarlo desde aquí, va el instructivo y tú adjuntas el archivo
+      en el mismo mensaje.</p>
+  `;
+  html+=`<h2 class="sec">Compartir y unir scores</h2>
+    ${msgUnir?'<div class="ok-msg">'+esc(msgUnir)+'</div>':''}
+    ${errUnir?'<div class="err">'+esc(errUnir)+'</div>':''}
+    <button class="btn sec" onclick="compartirDia()">Mandar ${esc(S.campos[S.diaActivo].fecha)} por WhatsApp</button>
+    <div class="campo" style="margin-top:11px"><label>Pegar un código recibido</label>
+      <textarea class="codigo" id="pegado" placeholder="PI26.0.j0:445443…"></textarea></div>
+    <button class="btn" onclick="unirCodigo($('pegado').value,false)">Unir sin pisar lo mío</button>
+    <button class="btn sec" onclick="unirCodigo($('pegado').value,true)">Unir y reemplazar lo distinto</button>
+    <p class="nota-txt">Cada quien anota su foursome y manda su código al grupo; el que lo recibe lo une y
+      queda con el torneo completo. Los huecos se rellenan solos y solo se avisan los golpes que no coinciden.</p>
+    <h2 class="sec">Leer la tarjeta con IA</h2>
+    <div class="campo"><label>API key de Anthropic</label>
+      <input type="text" value="${esc(S.ia.key)}" placeholder="sk-ant-…"
+        onchange="setIA('key',this.value)" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="campo"><label>Modelo</label>
+      <input type="text" value="${esc(S.ia.modelo)}" onchange="setIA('modelo',this.value)"
+        autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <p class="nota-txt">La key se guarda solo en este teléfono y se manda directo a Anthropic; no pasa por
+      ningún otro lado. Se saca en console.anthropic.com y cada lectura cuesta unos centavos.
+      Sin key la app funciona igual: la foto te sirve para transcribir a mano.</p>
+    <h2 class="sec">Respaldo</h2>
+    <button class="btn sec" onclick="exportar()">Descargar respaldo (.json)</button>
+    <button class="btn sec" onclick="$('archivo').click()">Restaurar desde respaldo</button>
+    <input type="file" id="archivo" accept=".json" style="display:none" onchange="importar(this)">
+    <button class="btn peligro" onclick="borrarTodo()">Borrar todos los scores</button>
+    <p class="nota-txt">Los datos se guardan en este iPhone. Descarga un respaldo si vas a cambiar de teléfono.</p>`;
+  $('v-ajustes').innerHTML=html;
+}
+function gridHoyos(d,k){
+  let a='<div class="hoyos-grid">',b='<div class="hoyos-grid" style="margin-top:5px">';
+  for(let h=0;h<9;h++) a+=`<div class="h">${h+1}</div>`;
+  for(let h=0;h<9;h++) a+=`<input type="number" value="${S.campos[d][k][h]}" onchange="setHoyo(${d},'${k}',${h},this.value)">`;
+  for(let h=9;h<18;h++) b+=`<div class="h">${h+1}</div>`;
+  for(let h=9;h<18;h++) b+=`<input type="number" value="${S.campos[d][k][h]}" onchange="setHoyo(${d},'${k}',${h},this.value)">`;
+  return a+'</div>'+b+'</div>';
+}
+function setJug(i,k,v){ S.jugadores[i][k]=k==='indice'?parseFloat(v)||0:v; guardar(); render(); }
+function setCampo(d,k,v){ S.campos[d][k]=(k==='nombre')?v:parseFloat(v)||0; guardar(); render(); }
+function setHoyo(d,k,h,v){ S.campos[d][k][h]=parseInt(v)||0; guardar(); render(); }
+function setIA(k,v){ S.ia[k]=v.trim(); guardar(); render(); }
+function setFormato(f){ S.torneo.formato=f; guardar(); render(); }
+function setHcp(b){ S.torneo.usarHcp=b; guardar(); render(); }
+
+function exportar(){
+  const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='pacos-invitacional-'+new Date().toISOString().slice(0,10)+'.json';
+  a.click(); URL.revokeObjectURL(a.href);
+}
+function importar(inp){
+  const f=inp.files[0]; if(!f) return;
+  const l=new FileReader();
+  l.onload=e=>{ try{ S=Object.assign(estadoInicial(),JSON.parse(e.target.result)); guardar(); render(); }
+    catch(err){ alert('El archivo no se pudo leer. Revisa que sea un respaldo de esta app.'); } };
+  l.readAsText(f);
+}
+function borrarTodo(){
+  if(confirm('Se borran todos los golpes capturados. Jugadores y campos se conservan.')){
+    S.scores={}; guardar(); render(); }
+}
+
+/* ============================================================
+   4.6 FOTO DE LA TARJETA
+   Toma o elige una foto, opcionalmente la lee con IA, y siempre
+   pasa por una cuadrícula de revisión antes de guardar nada.
+   ============================================================ */
+let foto=null;          // dataURL de la foto
+let borrador=null;      // {jid:[18]} en revisión
+let leyendo=false, errorIA='';
+
+function vistaFoto(){
+  const d=S.diaActivo, c=S.campos[d];
+  const grupo=S.grupos[d][S.grupoActivo];
+  let html=cinta(d)+`
+    <div class="segm">
+      <button class="${S.grupoActivo===0?'on':''}" onclick="setGrupo(0)">Grupo 1</button>
+      <button class="${S.grupoActivo===1?'on':''}" onclick="setGrupo(1)">Grupo 2</button>
+    </div>
+    <input type="file" id="camara" accept="image/*" capture="environment" style="display:none" onchange="tomarFoto(this)">
+    <input type="file" id="galeria" accept="image/*" style="display:none" onchange="tomarFoto(this)">`;
+
+  if(!foto){
+    html+=`<div class="foto-zona">
+      <button class="btn" style="margin:0" onclick="$('camara').click()">Tomar foto de la tarjeta</button>
+      <button class="btn sec" onclick="$('galeria').click()">Elegir de la galería</button>
+      <p>La foto se queda en tu teléfono. Sirve para transcribir cómodamente,
+      y si configuraste tu API key también puede leerse sola.</p>
+    </div>`;
+  }else{
+    html+=`<img src="${foto}" class="foto-prev" alt="Tarjeta fotografiada">
+      <div class="foto-acc">
+        <button class="btn sec" style="margin:0" onclick="$('camara').click()">Repetir foto</button>
+        <button class="btn sec" style="margin:0" onclick="quitarFoto()">Quitar</button>
+      </div>`;
+    if(S.ia.key){
+      html+=`<button class="btn" onclick="leerConIA()" ${leyendo?'disabled':''}>
+        ${leyendo?'Leyendo…':'Leer los scores con IA'}</button>`;
+    }else{
+      html+=`<p class="nota-txt">Para que la lea sola, agrega tu API key de Anthropic en Ajustes.
+        Mientras tanto, captúralos abajo mirando la foto.</p>`;
+    }
+  }
+
+  if(leyendo) html+=`<div class="cargando"><span class="spin"></span> Leyendo la tarjeta…</div>`;
+  if(errorIA) html+=`<div class="err">${esc(errorIA)}</div>`;
+
+  if(!borrador) borrador=Object.fromEntries(grupo.map(jid=>
+    [jid, Array.from({length:HOYOS},(_,h)=>scoreDe(d,jid,h))]));
+
+  // Cuadrícula de revisión
+  let th='<th class="nom">Jugador</th>';
+  for(let h=0;h<9;h++) th+=`<th>${h+1}</th>`; th+='<th>OUT</th>';
+  for(let h=9;h<18;h++) th+=`<th>${h+1}</th>`; th+='<th>IN</th><th>TOT</th>';
+  let fp='<td class="nom">Par</td>';
+  for(let h=0;h<9;h++) fp+=`<td>${c.par[h]}</td>`;
+  fp+=`<td>${c.par.slice(0,9).reduce((a,b)=>a+b,0)}</td>`;
+  for(let h=9;h<18;h++) fp+=`<td>${c.par[h]}</td>`;
+  fp+=`<td>${c.par.slice(9).reduce((a,b)=>a+b,0)}</td><td>${parTotal(c)}</td>`;
+
+  let filas='';
+  grupo.forEach(jid=>{
+    const j=jug(jid), v=borrador[jid]||Array(HOYOS).fill(null);
+    const so=v.slice(0,9).reduce((a,b)=>a+(b||0),0), si_=v.slice(9).reduce((a,b)=>a+(b||0),0);
+    let f=`<td class="nom">${esc(corto(j.nombre))}</td>`;
+    for(let h=0;h<9;h++) f+=celdaInput(jid,h,v[h]);
+    f+=`<td class="tot">${so||'·'}</td>`;
+    for(let h=9;h<18;h++) f+=celdaInput(jid,h,v[h]);
+    f+=`<td class="tot">${si_||'·'}</td><td class="tot">${(so+si_)||'·'}</td>`;
+    filas+=`<tr>${f}</tr>`;
+  });
+
+  html+=`<h2 class="sec">Revisar antes de guardar</h2>
+    <div class="scroll-x"><table class="card rev">
+      <thead><tr>${th}</tr></thead>
+      <tbody><tr class="par">${fp}</tr>${filas}</tbody>
+    </table></div>
+    <button class="btn" onclick="guardarBorrador()">Guardar en ${esc(c.fecha)} · Grupo ${S.grupoActivo+1}</button>
+    <button class="btn sec" onclick="limpiarBorrador()">Vaciar la cuadrícula</button>
+    <p class="nota-txt">Nada se guarda hasta que toques Guardar. Revisa cada número contra la foto:
+    la lectura automática se equivoca con la letra manuscrita.</p>`;
+  $('v-foto').innerHTML=html;
+}
+function celdaInput(jid,h,val){
+  return `<td class="inp"><input type="number" inputmode="numeric" placeholder="·"
+    value="${val??''}" onchange="setBorrador('${jid}',${h},this.value)"></td>`;
+}
+function setBorrador(jid,h,v){
+  const n=parseInt(v);
+  borrador[jid][h]=(isNaN(n)||n<1)?null:Math.min(15,n);
+  vistaFoto();
+}
+function limpiarBorrador(){
+  Object.keys(borrador).forEach(k=>borrador[k]=Array(HOYOS).fill(null));
+  vistaFoto();
+}
+function guardarBorrador(){
+  const d=S.diaActivo;
+  let n=0;
+  Object.entries(borrador).forEach(([jid,arr])=>arr.forEach((v,h)=>{
+    if(v!==null){ fijarScore(d,jid,h,v); n++; }
+  }));
+  alert(n+' golpes guardados en '+S.campos[d].fecha+'.');
+  S.vista='tarjeta'; borrador=null; guardar(); render();
+}
+function quitarFoto(){ foto=null; errorIA=''; vistaFoto(); }
+
+/* Comprime la foto antes de mandarla: las del iPhone son enormes */
+function comprimir(file,maxLado=1600){
+  return new Promise((res,rej)=>{
+    const img=new Image(), url=URL.createObjectURL(file);
+    img.onload=()=>{
+      const k=Math.min(1,maxLado/Math.max(img.width,img.height));
+      const cv=document.createElement('canvas');
+      cv.width=Math.round(img.width*k); cv.height=Math.round(img.height*k);
+      cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+      URL.revokeObjectURL(url);
+      res(cv.toDataURL('image/jpeg',0.85));
+    };
+    img.onerror=()=>{ URL.revokeObjectURL(url); rej(new Error('No se pudo abrir la imagen')); };
+    img.src=url;
+  });
+}
+async function tomarFoto(input){
+  const f=input.files[0]; if(!f) return;
+  errorIA='';
+  try{ foto=await comprimir(f); }
+  catch(e){ errorIA='No se pudo abrir esa imagen. Intenta con otra.'; }
+  input.value='';
+  vistaFoto();
+}
+
+async function leerConIA(){
+  if(!foto||!S.ia.key||leyendo) return;
+  leyendo=true; errorIA=''; vistaFoto();
+  const d=S.diaActivo, c=S.campos[d];
+  const grupo=S.grupos[d][S.grupoActivo];
+  const nombres=grupo.map(jid=>jug(jid).nombre);
+  const base64=foto.split(',')[1];
+
+  const instruccion =
+`Esta es la foto de una tarjeta de golf de ${esc(c.nombre)} (par ${parTotal(c)}).
+Los jugadores de este grupo son, en este orden: ${nombres.join(', ')}.
+
+Transcribe los golpes por hoyo de cada jugador. Reglas:
+- Devuelve SOLO un objeto JSON, sin explicación, sin markdown, sin backticks.
+- Formato exacto: {"jugadores":[{"nombre":"...","golpes":[18 valores]}]}
+- Cada golpe es un entero de 1 a 15, o null si el casillero está vacío o no se lee con certeza.
+- El arreglo "golpes" siempre trae exactamente 18 posiciones, del hoyo 1 al 18.
+- Usa los nombres tal como te los di; si en la tarjeta aparecen abreviados, hazlos coincidir.
+- No inventes números: ante la duda, pon null.
+- Ignora las filas de par, yardas e índice de dificultad; solo quiero los golpes de los jugadores.`;
+
+  try{
+    const r=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{
+        'content-type':'application/json',
+        'x-api-key':S.ia.key,
+        'anthropic-version':'2023-06-01',
+        'anthropic-dangerous-direct-browser-access':'true'
+      },
+      body:JSON.stringify({
+        model:S.ia.modelo, max_tokens:1500,
+        messages:[{role:'user',content:[
+          {type:'image',source:{type:'base64',media_type:'image/jpeg',data:base64}},
+          {type:'text',text:instruccion}
+        ]}]
+      })
+    });
+    if(!r.ok){
+      const t=await r.text();
+      throw new Error(r.status===401?'La API key no es válida. Revísala en Ajustes.'
+        :r.status===400&&t.includes('model')?'El modelo no existe. Cámbialo en Ajustes.'
+        :'La API respondió '+r.status+'.');
+    }
+    const data=await r.json();
+    const txt=(data.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('');
+    const limpio=txt.replace(/```json|```/g,'').trim();
+    const obj=JSON.parse(limpio.slice(limpio.indexOf('{'),limpio.lastIndexOf('}')+1));
+
+    let aplicados=0;
+    (obj.jugadores||[]).forEach(item=>{
+      const jid=emparejar(item.nombre,grupo);
+      if(!jid||!Array.isArray(item.golpes)) return;
+      const arr=Array(HOYOS).fill(null);
+      item.golpes.slice(0,HOYOS).forEach((g,h)=>{
+        const n=parseInt(g);
+        if(!isNaN(n)&&n>=1&&n<=15){ arr[h]=n; aplicados++; }
+      });
+      borrador[jid]=arr;
+    });
+    if(!aplicados) errorIA='No se reconoció ningún golpe. Prueba con una foto más cerca y derecha, o captúralos a mano.';
+  }catch(e){
+    errorIA=e.message&&e.message.length<120?e.message
+      :'No se pudo leer la tarjeta. Revisa tu conexión o captúralos a mano.';
+  }
+  leyendo=false; vistaFoto();
+}
+/* Empareja el nombre que devolvió la IA con uno de los 4 del grupo */
+function emparejar(nombre,grupo){
+  if(!nombre) return null;
+  const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+  const n=norm(nombre);
+  let hit=grupo.find(jid=>norm(jug(jid).nombre)===n);
+  if(hit) return hit;
+  hit=grupo.find(jid=>{ const p=norm(jug(jid).nombre).split(' ')[0]; return n.includes(p)||p.includes(n); });
+  return hit||null;
+}
+
+/* ============================================================
+   4.6b VER EN VIVO — sincronización con Firebase (REST)
+   Sin conexión la app funciona igual: los golpes se encolan y se
+   suben en cuanto vuelve la señal. Cada golpe lleva sello de tiempo
+   y gana el más reciente (por celda), así dos teléfonos no se pisan.
+   Los scores vacíos viajan como v:0.
+   ============================================================ */
+const sincronizando=()=>!!(S.sync&&S.sync.activo&&S.sync.url);
+let syncOcupado=false, syncEstado='—', syncUltimo=0, timerSync=null;
+const baseSync=()=>S.sync.url.replace(/\/+$/,'')+'/api/torneo/'
+  +encodeURIComponent(S.sync.sala||'torneo')+'/scores';
+const cabSync=()=>({'content-type':'application/json','X-Torneo-Token':S.sync.token||''});
+
+function programarSync(){ if(!sincronizando())return; clearTimeout(timerSync); timerSync=setTimeout(()=>cicloSync(),1800); }
+
+/* Sube la cola en lotes; el servidor solo acepta el golpe más reciente */
+async function empujar(){
+  if(!S.pend.length) return;
+  const cola=[...S.pend];
+  for(let i=0;i<cola.length;i+=200){
+    const lote=cola.slice(i,i+200);
+    const r=await fetch(baseSync(),{method:'POST',headers:cabSync(),
+      body:JSON.stringify({celdas:lote.map(p=>({d:p.d,jid:p.jid,h:p.h,v:p.v,t:p.t}))})});
+    if(r.status===401) throw new Error('token');
+    if(!r.ok) throw new Error('subida '+r.status);
+  }
+  S.pend=S.pend.slice(cola.length); guardar();
+}
+async function jalar(){
+  const r=await fetch(baseSync(),{headers:cabSync()});
+  if(r.status===401) throw new Error('token');
+  if(!r.ok) throw new Error('bajada '+r.status);
+  const datos=await r.json();
+  let cambios=0;
+  (datos.celdas||[]).forEach(c=>{
+    if(!c||typeof c.t!=='number'||!jug(c.jid)) return;
+    const llave=c.d+'.'+c.jid+'.'+c.h;
+    if(!(llave in S.ct)||c.t>S.ct[llave]){
+      fijarScore(c.d,c.jid,c.h,c.v==null?null:c.v,c.t); cambios++;
+    }
+  });
+  return cambios>0;
+}
+async function cicloSync(){
+  if(!sincronizando()||syncOcupado) return;
+  syncOcupado=true;
+  try{
+    await empujar();
+    const hubo=await jalar();
+    syncEstado='en línea'; syncUltimo=Date.now();
+    const tecleando=typeof document!=='undefined'&&document.activeElement
+      &&document.activeElement.tagName==='INPUT';
+    if(hubo&&!tecleando) render(); else pintarSync();
+  }catch(e){ syncEstado = e.message==='token'?'token inválido':'sin señal'; pintarSync(); }
+  syncOcupado=false;
+}
+function pintarSync(){
+  const el=$('chipSync'); if(!el||!el.style) return;
+  if(!sincronizando()){ el.style.display='none'; return; }
+  el.style.display='';
+  const vivo=syncEstado==='en línea';
+  el.textContent=(vivo?'● en vivo':(syncEstado==='token inválido'?'○ token':'○ sin señal'))
+    +(S.pend.length?' · '+S.pend.length+' por subir':'');
+  const color=vivo?'var(--ok)':'var(--laton)';
+  el.style.borderColor=color; el.style.color=color;
+}
+function volcarTodo(){
+  Object.entries(S.scores||{}).forEach(([kd,jugs])=>{
+    const d=+kd.slice(1);
+    Object.entries(jugs).forEach(([jid,arr])=>(arr||[]).forEach((v,h)=>{
+      if(v!==null) S.pend.push({d,jid,h,v,t:S.ct[d+'.'+jid+'.'+h]||Date.now()});
+    }));
+  });
+}
+function setSync(k,v){
+  S.sync[k]= k==='activo'? v : String(v).trim();
+  if(k==='activo'&&v) volcarTodo();
+  guardar(); render();
+  if(sincronizando()) cicloSync();
+}
+
+/* ============================================================
+   4.7 COMPARTIR Y UNIR SCORES
+   Cada teléfono guarda su propia copia. Para que varios puedan
+   anotar, cada quien manda su día en un código corto por WhatsApp
+   y el que lo recibe lo une: se rellenan los huecos y se avisa
+   de cualquier golpe que venga distinto.
+   ============================================================ */
+const CH='-123456789ABCDEF';   // 0 = sin anotar, 1-15 = golpes
+
+function codificarDia(d){
+  const partes=S.jugadores.map(j=>{
+    const arr=Array.from({length:HOYOS},(_,h)=>scoreDe(d,j.id,h));
+    if(arr.every(v=>v===null)) return null;
+    return j.id+':'+arr.map(v=>CH[v==null?0:Math.min(15,Math.max(1,v))]).join('');
+  }).filter(Boolean);
+  return partes.length? 'PI26.'+d+'.'+partes.join(',') : null;
+}
+function decodificar(txt){
+  const m=String(txt||'').trim().match(/PI26\.(\d)\.([^\s]+)/);
+  if(!m) return null;
+  const out={};
+  m[2].split(',').forEach(p=>{
+    const [jid,cad]=p.split(':');
+    if(!jid||!cad||cad.length<HOYOS) return;
+    out[jid]=cad.slice(0,HOYOS).split('').map(c=>{ const i=CH.indexOf(c); return i<=0?null:i; });
+  });
+  return Object.keys(out).length? {dia:+m[1],scores:out} : null;
+}
+
+/* ------------------------------------------------------------
+   SEMILLA: rondas ya jugadas que viajan dentro del archivo, para
+   que quien abra la app por primera vez llegue con el torneo al
+   corriente sin pegar códigos a mano. Se aplica una sola vez por
+   código y jamás pisa un golpe ya capturado. Va marcada con la
+   fecha de la ronda, no con la de hoy, para que cualquier
+   corrección posterior le gane al sincronizar.
+   ------------------------------------------------------------ */
+const SEMILLAS = [
+  'PI26.0.j0:654757567378697457,j1:685769778666556355,j2:427434494454365565,j3:645746566367555436,j4:745664776377668347,j5:645736675356585458,j6:656634686556686567,j7:755534575466656566'
+];
+const SEMILLA_TS = Date.UTC(2026,7,25);      // cierre del lun 24 ago
+function sembrar(){
+  if(!Array.isArray(S.semillas)) S.semillas=[];
+  let puestos=0;
+  SEMILLAS.forEach((cod,i)=>{
+    if(S.semillas.indexOf(i)>=0) return;
+    const dec=decodificar(cod);
+    if(!dec) return;
+    Object.entries(dec.scores).forEach(([jid,arr])=>{
+      if(!jug(jid)) return;
+      arr.forEach((v,h)=>{
+        if(v===null) return;
+        if(scoreDe(dec.dia,jid,h)!==null) return;   // respeta lo capturado
+        fijarScore(dec.dia,jid,h,v,SEMILLA_TS); puestos++;
+      });
+    });
+    S.semillas.push(i);
+  });
+  if(puestos) guardar();
+  return puestos;
+}
+
+let msgUnir='', errUnir='';
+function unirCodigo(txt,sobrescribir){
+  const dec=decodificar(txt);
+  if(!dec){ errUnir='Ese código no se entiende. Cópialo completo, empieza con PI26.'; msgUnir=''; render(); return; }
+  let nuevos=0, choques=0, iguales=0;
+  Object.entries(dec.scores).forEach(([jid,arr])=>{
+    if(!jug(jid)) return;
+    arr.forEach((v,h)=>{
+      if(v===null) return;
+      const mio=scoreDe(dec.dia,jid,h);
+      if(mio===null){ fijarScore(dec.dia,jid,h,v); nuevos++; }
+      else if(mio!==v){ choques++; if(sobrescribir) fijarScore(dec.dia,jid,h,v); }
+      else iguales++;
+    });
+  });
+  const dia=S.campos[dec.dia];
+  msgUnir=`${dia.fecha} · ${dia.nombre}: ${nuevos} golpes nuevos, ${iguales} que ya coincidían`
+    + (choques? `, ${choques} distintos ${sobrescribir?'reemplazados':'que se conservaron como los tenías'}.`:'.');
+  errUnir=choques&&!sobrescribir? 'Hay '+choques+' golpes que no coinciden. Si el otro teléfono tiene la versión buena, vuelve a unir con Reemplazar.':'';
+  guardar(); render();
+}
+/* Reenvía la app al grupo: intenta mandar el archivo y, si el iPhone no
+   deja adjuntarlo, manda el instructivo para que lo bajen de donde esté. */
+function textoInstalacion(){
+  return `🏌️ ${S.torneo.nombre} — el marcador del torneo\n\n`
+    +`CÓMO INSTALARLA (una sola vez):\n`
+    +`1. Toca el archivo y elige Compartir → Guardar en Archivos\n`
+    +`2. Ábrelo desde Archivos: se abre en Safari\n`
+    +`3. En Safari toca Compartir → Añadir a pantalla de inicio\n\n`
+    +`Ya la tienes como app. Trae los 4 campos con su tarjeta real,\n`
+    +`los grupos de los 4 días y el handicap de cada quien.\n\n`
+    +`CÓMO USARLA:\n`
+    +`• Pestaña Hoy: anota tu foursome hoyo por hoyo\n`
+    +`• Al terminar la ronda: Tarjeta → Mandar este día por WhatsApp\n`
+    +`• Si te llega un código: Ajustes → Unir sin pisar lo mío\n\n`
+    +`Así todos quedamos con el torneo completo.`;
+}
+async function compartirApp(){
+  const texto=textoInstalacion();
+  // 1) Intentar adjuntar el archivo mismo
+  try{
+    const r=await fetch(location.href);
+    if(r.ok){
+      const html=await r.text();
+      const archivo=new File([html],'pacos-invitacional-2026.html',{type:'text/html'});
+      if(navigator.canShare&&navigator.canShare({files:[archivo]})){
+        await navigator.share({files:[archivo],text:texto}); return;
+      }
+    }
+  }catch(e){ /* file:// suele bloquear leerse a sí mismo */ }
+  // 2) Mandar al menos el instructivo
+  try{
+    if(navigator.share){ await navigator.share({text:texto}); return; }
+    await navigator.clipboard.writeText(texto);
+    alert('Instructivo copiado. Pégalo en el grupo de WhatsApp y adjunta el archivo.');
+  }catch(e){
+    if(e&&e.name==='AbortError') return;
+    prompt('Copia esto y mándalo por WhatsApp:',texto);
+  }
+}
+async function compartirDia(){
+  const d=S.diaActivo, cod=codificarDia(d);
+  if(!cod){ alert('Todavía no hay golpes capturados en este día.'); return; }
+  const texto=S.campos[d].fecha+' · '+S.campos[d].nombre+' — scores de Paco\'s Invitacional.\n'
+    +'Pégalo en Ajustes → Unir scores.\n\n'+cod;
+  try{
+    if(navigator.share){ await navigator.share({text:texto}); return; }
+    await navigator.clipboard.writeText(texto);
+    alert('Código copiado. Pégalo en el grupo de WhatsApp.');
+  }catch(e){
+    prompt('Copia este código y mándalo por WhatsApp:',cod);
+  }
+}
+
+/* ============================================================
+   5. NAVEGACIÓN
+   ============================================================ */
+const VISTAS=[
+  {id:'hoy',et:'Hoy',svg:'<path d="M12 3v10"/><path d="M12 3l7 3-7 3"/><circle cx="12" cy="19" r="2"/>'},
+  {id:'tarjeta',et:'Tarjeta',svg:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/>'},
+  {id:'pos',et:'Tabla',svg:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'},
+  {id:'presiones',et:'Presiones',svg:'<path d="M4 19h16"/><path d="M7 19V9"/><path d="M12 19V5"/><path d="M17 19v-6"/><circle cx="12" cy="5" r="1.6"/>'},
+  {id:'grupos',et:'Grupos',svg:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M15 19c0-2 2-3.5 4-3.5s2.5 1 2.5 2.5"/>'},
+  {id:'foto',et:'Foto',svg:'<path d="M3 8a2 2 0 0 1 2-2h2l1.5-2h7L17 6h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="12.5" r="3.2"/>'},
+  {id:'sliding',et:'Sliding',svg:'<path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2.2"/><circle cx="15" cy="12" r="2.2"/><circle cx="7" cy="17" r="2.2"/>'},
+  {id:'ajustes',et:'Ajustes',svg:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>'}
+];
+function pintarNav(){
+  $('nav').innerHTML=VISTAS.map(v=>`<button class="${S.vista===v.id?'on':''}" onclick="setVista('${v.id}')">
+    <svg viewBox="0 0 24 24">${v.svg}</svg>${v.et}</button>`).join('');
+}
+function setVista(v){ S.vista=v; guardar(); render(); }
+function setDia(d){ S.diaActivo=d; S.hoyoActivo=0; borrador=null; guardar(); render(); }
+
+function render(){
+  $('tituloTorneo').textContent=S.torneo.nombre;
+  $('chipFormato').textContent=(esStableford()?'Stableford':'Stroke')+(S.torneo.usarHcp?' · neto':' · bruto');
+  $('tabsDias').innerHTML=S.campos.map((c,d)=>
+    `<button class="dia ${S.diaActivo===d?'on':''}" onclick="setDia(${d})">
+      <b>${esc(c.nombre)}</b><i>${esc(c.fecha)} · ${esc(c.salidas[0])}</i></button>`).join('');
+  VISTAS.forEach(v=>$('v-'+v.id).classList.toggle('on',S.vista===v.id));
+  ({hoy:vistaHoy,foto:vistaFoto,tarjeta:vistaTarjeta,pos:vistaPos,presiones:vistaPresiones,sliding:vistaSliding,grupos:vistaGrupos,ajustes:vistaAjustes})[S.vista]();
+  pintarNav();
+  pintarSync();
+}
+
+cargar();
+render();
+if(sincronizando()) cicloSync();
+setInterval(()=>cicloSync(), 15000);
+</script>
+</body>
+</html>
